@@ -4,6 +4,7 @@
 * [ROS community](https://answers.ros.org/)
 * [ROS stackoverflow](https://stackoverflow.com/questions/tagged/ros)
 * [Module Reading List](https://lincoln.rl.talis.com/lists/8B9035AF-B3DE-21ED-D79F-F01A6C52D556)
+* Using the [L-CAS software repository](https://github.com/LCAS/rosdistro/wiki#the-l-cas-build-farm) at home (only for ROS _kinetic_ on Ubuntu 16.04LTS)
 
 # Software Engineering
 
