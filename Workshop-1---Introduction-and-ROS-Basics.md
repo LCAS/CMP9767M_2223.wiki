@@ -1,0 +1,19 @@
+# TASK 1 – READING EXERCISE (HOMEWORK)
+
+1.	Familiarise yourself with the module’s reading list at https://lincoln.rl.talis.com/lists/8B9035AF-B3DE-21ED-D79F-F01A6C52D556.html 
+
+2.	Read chapter 2 of Mahtani et al, “Effective Robotics Programming with ROS” (available on blackboard)
+
+# TASK 2 – ROS TUTORIALS
+Complete the “Beginner Level” tutorials 1-7 at http://wiki.ros.org/ROS/Tutorials. If you have previous ROS experience, you may skip over the bits you already know, but be prepared to answer questions by the delivery team on the different concepts.
+
+# TASK 3 – PROPRIOCEPTIVE SENSING
+A computer is already seen as a central part of any robot. In ROS, different components are communicating with one another over _topics_. "Proprioceptive Sensing" refers to measuring the internal (as opposed to the external) state of a robot/computer. As a very simple example, the currently free memory (RAM) of a computer could be considered as part of the internal state. This information may well be relevant to another component in a robot, e.g. to decide if the resources available are adequate to run some algorithm. Hence, your first job is to write a _Publisher_ for a topic called `/freemem` that continuously publishes the currently free memory of your computer. The type of the Publisher shall be `std_msgs/String`, i.e., you will just be publishing this as a text.
+There are many different possibilities to achieve this: 
+* Use existing command line tools, such as `rostopic pub` and read the information from e.g. `/proc/meminfo` and parse the relevant parts using command line tools
+* Write a small ROS python node that, e.g., uses `psutil` (in general [stackoverflow](https://stackoverflow.com/questions/276052/how-to-get-current-cpu-and-ram-usage-in-python) is a very valuable resource you might end up using a lot), creates a `rospy.Publisher` and publishes the information required.
+
+Whichever way you choose, this is already a typical example of how ROS is used in robotic systems: System information from hardware is read by components (sensors) and published regularly on a topic, making the information available to other components.
+
+This task will require you to research some way to accomplish it on your own, but please discuss with your fellow students and the delivery team.
+
