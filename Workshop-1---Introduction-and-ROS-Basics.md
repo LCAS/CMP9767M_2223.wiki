@@ -2,7 +2,7 @@
 
 1.	Familiarise yourself with the module’s reading list at https://lincoln.rl.talis.com/lists/8B9035AF-B3DE-21ED-D79F-F01A6C52D556.html 
 
-2.	Read chapter 2 of Mahtani et al, “Effective Robotics Programming with ROS” (available on blackboard)
+2.	Read chapter 2 of _Mahtani et al, “Effective Robotics Programming with ROS”_ (available on blackboard)
 
 # TASK 2 – ROS TUTORIALS
 Complete the “Beginner Level” tutorials 1-7 at http://wiki.ros.org/ROS/Tutorials. If you have previous ROS experience, you may skip over the bits you already know, but be prepared to answer questions by the delivery team on the different concepts.
@@ -17,3 +17,6 @@ Whichever way you choose, this is already a typical example of how ROS is used i
 
 This task will require you to research some way to accomplish it on your own, but please discuss with your fellow students and the delivery team.
 
+# (Optional) TASK 4 - Install distribution on your own computer
+
+Consider installing Ubuntu and the L-CAS software on your own computer: https://github.com/LCAS/CMP9767M/wiki/useful-resources#install-the-l-cas-ubuntu-distribution-for-the-module-on-your-own-pc
