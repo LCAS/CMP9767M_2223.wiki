@@ -14,7 +14,7 @@
 * ROSTest: How to write unit tests using [rostest](http://wiki.ros.org/rostest)
 * [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software))
 
-# Install Ubuntu for the Module on your own PC
+# Install the L-CAS Ubuntu Distribution for the Module on your own PC
 
 * Install Ubuntu alongside Windows: https://www.tecmint.com/install-ubuntu-16-04-alongside-with-windows-10-or-8-in-dual-boot/
 * Make sure you install [Ubuntu 16.04LTS (Xenial Xerus)](http://releases.ubuntu.com/16.04.5/)
