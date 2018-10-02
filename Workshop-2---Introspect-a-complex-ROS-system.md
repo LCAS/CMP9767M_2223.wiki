@@ -1,5 +1,5 @@
 # TASK 5 – (More) ROS TUTORIALS
-Carry on with “Beginner Level” tutorials 8, 9 and 18  at http://wiki.ros.org/ROS/Tutorials. Also check "Intermediate Level" tutoirals 2 and 3. Finally, "TF tutorials" at http://wiki.ros.org/tf/Tutorials are also quite relevant (choose c++ or python version, no need to read both).
+Carry on with “Beginner Level” tutorials 8, 9 and 18  at http://wiki.ros.org/ROS/Tutorials. Also check "Intermediate Level" tutorials 2 and 3. Finally, "TF tutorials" at http://wiki.ros.org/tf/Tutorials are also quite relevant (choose c++ or python version, no need to read both).
 
 If you have previous ROS experience, you may skip over the bits you already know, but be prepared to answer questions by the delivery team on the different concepts.
 
