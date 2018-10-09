@@ -9,7 +9,7 @@
 
 # Python
 
-* [Python Cheat Sheet](Python Cheat Sheet.pdf)
+* [Python Cheat Sheet](Python_Cheat_Sheet.pdf)
 * [Jupyter Tutorial Notebooks](https://github.com/jradcliffe5/Python-Lectures)
 
 # Software Engineering
