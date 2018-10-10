@@ -12,11 +12,12 @@ sudo apt update && sudo apt upgrade
 
 Figure out how to do this and get some help if needed
 
-# Task 2: Tutorial to create a ROS package
+# Task 2: Tutorial to create a ROS package 
 
 * Basically, follow http://wiki.ros.org/ROS/Tutorials/CreatingPackage 
 * Discuss the dependencies you may need and you consider!
-* Complete the `package.xml` with your own information
+* Complete the `package.xml` with your own information,
+* Implement a simple Publisher/Subscriber as in Tutorials ("Writing a Simple Publisher and Subscriber")[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29] (You may skip over to Task 3 already if you are confident with this)
 
 # Task 3: Write a simple Python Controller
 
