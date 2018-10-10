@@ -1,15 +1,33 @@
 We shall develop our own first ROS package(s) in Python today.
 
+# Task 0: Always update!
+
+We continuously release updates to our robotic software (and to ROS), so update regularly!
+
+```
+sudo apt update && sudo apt upgrade
+```
+
 # Task 1: Launch the Thorvald simulation
 
 Figure out how to do this and get some help if needed
 
-# Task 2: Tutorial to create package
+# Task 2: Tutorial to create a ROS package
 
 * Basically, follow http://wiki.ros.org/ROS/Tutorials/CreatingPackage 
 * Discuss the dependencies you may need and you consider!
 * Complete the `package.xml` with your own information
 
 # Task 3: Write a simple Python Controller
+
+Here is what it should achieve:
+
+* run across the field at up to `2 m/s`
+* turn around from any obstacles (the walls), so don't hit them, and keep going
+* _(Optional challenge):_ Record the distance travelled so far and publish on a topic `/mileage` (so, you may indeed want to convert the value to _miles_).
+
+In addition, you should create a [ROS launch file](http://wiki.ros.org/roslaunch/XML) (e.g. as `<YOURPACKAGE>/launch/myrobot.launch`) that starts both the simulation and your component, as well as RViz to show the robot moving.
+
+Please make sure you keep this implementation safe (i.e. commit it to github)
 
 
