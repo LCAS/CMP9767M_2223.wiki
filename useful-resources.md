@@ -20,6 +20,8 @@
 * [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 * ROSTest: How to write unit tests using [rostest](http://wiki.ros.org/rostest)
 * [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software))
+* [Lynda: Up-Running-Git-GitHub](https://www.lynda.com/Git-tutorials/Up-Running-Git-GitHub/409275-2.html)
+* [Lynda: Git Essentials](https://www.lynda.com/Git-tutorials/Git-Essential-Training/100222-2.html)
 
 # Install the L-CAS Ubuntu Distribution for the Module on your own PC
 
