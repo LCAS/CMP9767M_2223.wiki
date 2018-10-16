@@ -17,6 +17,7 @@
 * GitHub
   * [Basic GitHub Workflow](https://guides.github.com/introduction/flow/)
   * [Forking and Pull Requests](https://guides.github.com/activities/forking/)
+* [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 * ROSTest: How to write unit tests using [rostest](http://wiki.ros.org/rostest)
 * [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software))
 
