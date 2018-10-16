@@ -7,7 +7,7 @@ This week, you shall *all* start using GitHub for our development process. We wi
 
 # Task 2
 
-1. Add your code from previous weeks into its own package in a separate branch (e.g. `week 3`).
+1. Add your code from previous weeks into its own package in a separate branch (e.g. `week_3`).
 1. Open a "pull request" against the `master` branch of https://github.com/LCAS/CMP9767M. 
 1. Observe the continuous integration output
 
