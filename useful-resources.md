@@ -12,17 +12,20 @@
 * [Python Cheat Sheet](Python_Cheat_Sheet.pdf)
 * [Jupyter Tutorial Notebooks](https://github.com/jradcliffe5/Python-Lectures)
 
-# Software Engineering
+# Software Engineering & Version Control System (GIT)
 
 * GitHub
   * [Basic GitHub Workflow](https://guides.github.com/introduction/flow/)
   * [Forking and Pull Requests](https://guides.github.com/activities/forking/)
-* [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
-* [Pro Git Free Book](https://git-scm.com/book/en/v2)
-* ROSTest: How to write unit tests using [rostest](http://wiki.ros.org/rostest)
-* [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software))
-* [Lynda: Up-Running-Git-GitHub](https://www.lynda.com/Git-tutorials/Up-Running-Git-GitHub/409275-2.html)
-* [Lynda: Git Essentials](https://www.lynda.com/Git-tutorials/Git-Essential-Training/100222-2.html)
+  * [Lynda: Up-Running-Git-GitHub](https://www.lynda.com/Git-tutorials/Up-Running-Git-GitHub/409275-2.html)
+* Git
+  * [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
+  * [Pro Git Free Book](https://git-scm.com/book/en/v2)
+  * [Good git basic tutorial](https://git-scm.com/docs/gittutorial)
+  * [Lynda: Git Essentials](https://www.lynda.com/Git-tutorials/Git-Essential-Training/100222-2.html)
+* Testing
+  * ROSTest: How to write unit tests using [rostest](http://wiki.ros.org/rostest)
+  * [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software))
 
 # Install the L-CAS Ubuntu Distribution for the Module on your own PC
 
