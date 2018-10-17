@@ -11,6 +11,7 @@
 
 * [Python Cheat Sheet](Python_Cheat_Sheet.pdf)
 * [Jupyter Tutorial Notebooks](https://github.com/jradcliffe5/Python-Lectures)
+* [Collection of free Python Courses](https://github.com/EbookFoundation/free-programming-books/blob/master/free-courses-en.md#python)
 
 # Software Engineering & Version Control System (GIT)
 
