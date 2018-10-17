@@ -1,5 +1,7 @@
 This week, you shall *all* start using GitHub for our development process. We will learn about *forking*, *pulling*, *merging*
 
+You may find the official [GitHub Desktop Client](https://desktop.github.com/) useful for you daily work, but also learn the command line tools!. To install the unofficial build for Linux, execute [this script](https://gist.github.com/marc-hanheide/171bf4008d5bad6ab96f32196a288d19), then launch it with the (very inaptly named) command `desktop`.
+
 # Task 1
 
 Look at https://guides.github.com/introduction/git-handbook/ and Find the Section "Example: Start a new repository and publish it to GitHub"
