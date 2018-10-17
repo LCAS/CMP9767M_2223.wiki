@@ -2,14 +2,22 @@ This week, you shall *all* start using GitHub for our development process. We wi
 
 # Task 1
 
-1. Fork https://github.com/LCAS/CMP9767M into your own repository (if you haven't done so yet), then clone on your computer
-1. create a new branch from the master branch, named `week_4` and make sure you are working in that branch (how can you check?)
+Look at https://guides.github.com/introduction/git-handbook/ and Find the Section "Example: Start a new repository and publish it to GitHub"
+
+1. Do those steps to put your source code into a remote GitHub (public) repository that you created. 
+1. Team up with somebody else, can `git clone` their respective repository.
+1. Each of you edit some files in your local own repository and discuss how the other one can get them.
+
+# Task 2
+
+1. Fork https://github.com/LCAS/CMP9767M into your own github account (if you haven't done so yet), then clone on your computer
+1. create a new branch from the `master` branch, named `week_4` and make sure you are working in that branch (how can you check?)
 1. create and commit a file `mytest.txt` in branch `week_4` with content:
     ```
     this is some
     text I include in this file
     ```
-1. check out branch `master` again
+1. check out branch `master` again (where did you file go?)
 1. check out a new branch `week_4_sidetrack` based on `master`
 1. create and commit again a file `mytest.txt` in branch `week_4_sidetrack` with content:
     ```
@@ -17,15 +25,15 @@ This week, you shall *all* start using GitHub for our development process. We wi
     text I include in this file
     ```
 1. check out `week_4` again
-1. merge `week_4_sidetrack` into `week_4` (you'll have a conflict!)
+1. merge `week_4_sidetrack` into `week_4` (you'll have a conflict to resolve)
 
-# Task 2
+# Task 3
 
-1. Add your code from previous weeks into its own package in a separate branch (e.g. `week_3`).
+1. Add your code from previous weeks into its own package in a separate branch (e.g. `week_3`), based on the `master` branch.
 1. Open a "pull request" against the `master` branch of https://github.com/LCAS/CMP9767M. 
 1. Observe the continuous integration output
 
-# Task 3 
+# Task 4 (optional) 
 
 * Read about http://wiki.ros.org/rostest and design your own test for your code from last week
 
