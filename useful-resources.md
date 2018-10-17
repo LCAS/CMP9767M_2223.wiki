@@ -35,3 +35,7 @@
 * Install the L-CAS Ubuntu distribution as explained here: https://github.com/LCAS/rosdistro/wiki#the-l-cas-build-farm 
   * To make your life as easy as possible, here is an automated way to install everything necessary: https://github.com/LCAS/rosdistro/wiki#batch-install
 * try `sudo apt-get install ros-kinetic-desktop ros-kinetic-uol-cmp9767m-base`
+
+# Thorvald Tips and Tricks
+
+* simple keyboard teleop with Thorvald simulation: `rosrun turtlebot_teleop turtlebot_teleop_key /turtlebot_teleop/cmd_vel:=/twist_mux/cmd_vel`
