@@ -10,7 +10,7 @@ You should know by now how to do that
 
 # Task 2: write a unit test
 
-1. Look at https://github.com/steup/Ros-Test-Example/tree/master/src/python_testand understand it
+1. Look at https://github.com/steup/Ros-Test-Example/tree/master/src/python_test and understand it
 1. Look at https://github.com/LCAS/CMP9767M/tree/master/uol_cmp9767m_base/tests and understand it
 1. Based on [`testme.test`] extend it with a test that moves the Thorvald robot 1m forward and returns success if it does so within 30 seconds.
 
