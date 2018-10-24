@@ -6,6 +6,16 @@
 * [Module Reading List](https://lincoln.rl.talis.com/lists/8B9035AF-B3DE-21ED-D79F-F01A6C52D556)
 * Using the [L-CAS software repository](https://github.com/LCAS/rosdistro/wiki#the-l-cas-build-farm) at home (only for ROS _kinetic_ on Ubuntu 16.04LTS)
 * [ROS Cheat Sheet](ROScheatsheet_catkin.pdf)
+* Steps to create a fresh workspace:
+  1. decide where you want your workspace, e.g. in `~/CMP9676M_ws`
+  1. create the workspace and the `src/` directory within in one go: `mkdir -p ~/CMP9676M_ws/src`
+  1. go to the source directory: `cd ~/CMP9676M_ws/src`
+  1. clone any repository you want to us: `git clone https://github.com/YOURNAME/CMP9767M.git`
+  1. go to the top-level dir of the workspace: `cd ~/CMP9676M_ws` and invoke `catkin_make`
+  1. go to the checked out source dir: `cd ~/CMP9676M_ws/src/CMP9767M.git`
+  1. add the upstream remote `git remote add upstream https://github.com/LCAS/CMP9767M.git`
+  1. update from upstream: `git pull upstream master`
+
 
 # Python
 
