@@ -4,7 +4,7 @@
 1. decide where you want your workspace, e.g. in `~/CMP9676M_ws`
 1. create the workspace and the `src/` directory within in one go: `mkdir -p ~/CMP9676M_ws/src`
 1. go to the source directory: `cd ~/CMP9676M_ws/src`
-1. clone any repository you want to us: `git clone https://github.com/YOURNAME/CMP9767M.git`
+1. clone any repository you want to us: `git clone https://github.com/YOURNAME/CMP9767M`
 1. go to your local cloned repository (`cd ~/CMP9676M_ws/src/CMP9767M.git`)  and configure git: 
     1. `git config credential.helper cache` (avoids retypign password again and again)
     1. `git config user.name "YOUR NAME"`
@@ -15,7 +15,7 @@
 
 # Update from upstream
 
-1. go to the checked out source dir: `cd ~/CMP9676M_ws/src/CMP9767M.git`
+1. go to the checked out source dir: `cd ~/CMP9676M_ws/src/CMP9767M`
 1. add the upstream remote `git remote add upstream https://github.com/LCAS/CMP9767M.git`
 1. update from upstream: `git pull upstream master`
 
