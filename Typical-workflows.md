@@ -6,9 +6,9 @@
 1. go to the source directory: `cd ~/CMP9676M_ws/src`
 1. clone any repository you want to us: `git clone https://github.com/YOURNAME/CMP9767M.git`
 1. go to your checkout code and configure git: 
-  1. `git config credential.helper cache` (avoids retypign password again and again)
-  1. `git config user.name "YOUR NAME"`
-  1. `git config user.email "12345678@students.lincoln.ac.uk"` (replace with your ID)
+    1. `git config credential.helper cache` (avoids retypign password again and again)
+    1. `git config user.name "YOUR NAME"`
+    1. `git config user.email "12345678@students.lincoln.ac.uk"` (replace with your ID)
 1. go to the top-level dir of the workspace: `cd ~/CMP9676M_ws` and invoke `catkin_make`
 1. source the workspace: `source devel/setup.bash`
 
