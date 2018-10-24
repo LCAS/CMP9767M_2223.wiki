@@ -27,4 +27,7 @@
 1. create a new feature branch: `git checkout -b NEW_FEATURE` (replace `NEW_FEATURE` with a meaningful name)
 1. do some work and make commits... 
 1. push the new branch to your GitHub repository: `git push -u origin NEW_FEATURE`
-1. go to 
+
+# Troubleshooting
+
+* Make sure the outdated gazebo is removed: `sudo apt-get purge ros-kinetic-gazebo-*`
