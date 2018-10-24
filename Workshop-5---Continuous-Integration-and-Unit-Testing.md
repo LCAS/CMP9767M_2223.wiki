@@ -6,6 +6,7 @@ You should know by now how to do that
 
 1. Clone your fork of the CMP9767M repository
 1. Pull in the changes from upstream (research how to do it)
+1. Run the `simple-test.py` and understand what it does
 1. Run the `testme.test` ROS test
 
 # Task 2: write a unit test
