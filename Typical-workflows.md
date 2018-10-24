@@ -4,6 +4,8 @@
 1. decide where you want your workspace, e.g. in `~/CMP9676M_ws`
 1. create the workspace and the `src/` directory within in one go: `mkdir -p ~/CMP9676M_ws/src`
 1. go to the source directory: `cd ~/CMP9676M_ws/src`
+1. update system `sudo apt-get update && sudo apt-get upgrade`
+1. install all dependencies: `rosdep install -from-paths . -i -y`
 1. clone any repository you want to us: `git clone https://github.com/YOURNAME/CMP9767M`
 1. go to your local cloned repository (`cd ~/CMP9676M_ws/src/CMP9767M.git`)  and configure git: 
     1. `git config credential.helper cache` (avoids retypign password again and again)
