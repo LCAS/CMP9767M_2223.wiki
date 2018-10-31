@@ -6,7 +6,7 @@
     sudo apt-get install \
         ros-kinetic-opencv-apps \
         ros-kinetic-rqt-image-view \
-        ros-kinetic-uol-cmp-9767m-base \
+        ros-kinetic-uol-cmp9767m-base \
         ros-kinetic-find-object-2d \
         ros-kinetic-video-stream-opencv \
         ros-kinetic-topic-tools \
