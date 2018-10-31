@@ -17,7 +17,7 @@
 
 1. Display the tf tree of the Thorvald robot, explain what a *frame* is (http://wiki.ros.org/tf might help, as might this [scientific paper](http://wiki.ros.org/Papers/TePRA2013_Foote?action=AttachFile&do=view&target=TePRA2013_Foote.pdf))
 1. find a way to display the position of the robot's Kinect camera (frame `thorvald_001/kinect2_rgb_optical_frame`) in global (`thorvald_001/odom`) coordinates
-    * you may either implement Python code, following http://wiki.ros.org/tf/TfUsingPython#TransformListener, or
+    * you may either implement Python code, following the [TranformListener example](http://wiki.ros.org/tf/TfUsingPython#TransformListener) or the [newer tutorials](http://wiki.ros.org/tf2/Tutorials/Writing%20a%20tf2%20listener%20%28Python%29), or
     * figure out how to use a command-line tool: `rosrun tf tf_echo`
 
 # Task 2: Fun with OpenCV and ROS
@@ -50,13 +50,13 @@
 ## Existing 2D Object Detector Tools based on local features
 
 * read http://introlab.github.io/find-object/ and http://wiki.ros.org/find_object_2d
-* read about the feature detectors and descriptors used at https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html
+* read about the feature detectors and descriptors used in the [OpenCV Documentation](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html)
 * install with `sudo apt-get install ros-kinetic-find-object-2d`
 * run as `rosrun find_object_2d find_object_2d image:=/cam/image_raw`
 * train objects and try different features
 
 
-## running Yolo:
+## running Yolo (if you have time):
 
 First, read about [yolo](https://pjreddie.com/darknet/yolo/), and even the original [yolo paper](https://pjreddie.com/media/files/papers/yolo_1.pdf)
 
