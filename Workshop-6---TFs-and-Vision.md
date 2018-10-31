@@ -20,6 +20,57 @@
     * you may either implement Python code, following http://wiki.ros.org/tf/TfUsingPython#TransformListener, or
     * figure out how to use a command-line tool: `rosrun tf tf_echo`
 
-# Task 2: Fun with OpenCV
+# Task 2: Fun with OpenCV and ROS
+
+## providing an image stream and view it
+
+* provide an image stream from live camera on topic `/cam/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=/dev/video0 camera_name:=cam visualize:=true`
+* provide an image stream from a video file on topic `/cam/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=video.mp4 camera_name:=cam visualize:=true`
+* relay a topic (useful to feed link up two pipelines), e.g. `rosrun topic_tools relay /thorvald_001/kinect2_camera/hd/image_color_rect /cam/image_raw`
+* view image streams: `rqt_image_view`
+* measure the frequency of an image topic: `rostopic hz`
+
+## Some coding practice in Python using `cv_bridge`
+
+1. create a catkin package `my_opencv_test`, which should depend on `cv_bridge` and `rospy` (remember how to do that?)
+1. be inspired by the implementation of [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/kinetic/cmp3641m-code-fragments/scripts/opencv_bridge.py) and code some small piece of python code that subscribes to the simulated kinetic of your Thorvald robot, and e.g. masks our any green stuff in the image
+1. (optional) also publish the result from the above operation
+
+# Task 3: Using more advanced CV:
+ 
+## Some OpenCV nodes readily available (it's about not reinventing the wheel, right?)
+
+* Look at http://wiki.ros.org/opencv_apps
+* install with `sudo apt-get install ros-kinetic-opencv-apps`
+* e.g. run any of the following:
+	* `rosrun opencv_apps simple_flow image:=/cam/image_raw`
+	* `rosrun opencv_apps find_contours image:=/cam/image_raw`
+	* always view output with `rqt_image_view`
+
+## Existing 2D Object Detector Tools based on local features
+
+* read http://introlab.github.io/find-object/ and http://wiki.ros.org/find_object_2d
+* read about the feature detectors and descriptors used at https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html
+* install with `sudo apt-get install ros-kinetic-find-object-2d`
+* run as `rosrun find_object_2d find_object_2d image:=/cam/image_raw`
+* train objects and try different features
+
+
+## running Yolo:
+
+First, read about [yolo](https://pjreddie.com/darknet/yolo/), and even the original [yolo paper](https://pjreddie.com/media/files/papers/yolo_1.pdf)
+
+1. clone into your workspace `git clone --recursive https://github.com/leggedrobotics/darknet_ros.git`
+1. install its depepndencies: `rosdep update; rosdep install --from-paths . -i -y`
+1. build it: `catkin_make`
+1. edit `./darknet_ros/darknet_ros/config/ros.yaml` to use the correct image topic, e.g.: 
+	```
+	  camera_reading:
+	    topic: /cam/image_raw
+    	queue_size: 1
+    ```
+1. source your workspace and run as `roslaunch darknet_ros darknet_ros.launch`
+
+
 
         
