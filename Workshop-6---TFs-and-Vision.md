@@ -36,7 +36,7 @@
 1. be inspired by the implementation of [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/kinetic/cmp3641m-code-fragments/scripts/opencv_bridge.py) and code some small piece of python code that subscribes to the simulated kinetic of your Thorvald robot, and e.g. masks our any green stuff in the image
 1. (optional) also publish the result from the above operation
 
-# Task 3: Using more advanced CV:
+# Task 3: Using more advanced CV
  
 ## Some OpenCV nodes readily available (it's about not reinventing the wheel, right?)
 
