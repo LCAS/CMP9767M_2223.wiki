@@ -17,8 +17,8 @@
 
 1. Display the tf tree of the Thorvald robot, explain what a *frame* is (http://wiki.ros.org/tf might help, as might this [scientific paper](http://wiki.ros.org/Papers/TePRA2013_Foote?action=AttachFile&do=view&target=TePRA2013_Foote.pdf))
 1. find a way to display the position of the robot's Kinect camera (frame `thorvald_001/kinect2_rgb_optical_frame`) in global (`thorvald_001/odom`) coordinates
-  * you may either implement Python code, following http://wiki.ros.org/tf/TfUsingPython#TransformListener, or
-  * figure out how to use a command-line tool: `rosrun tf tf_echo`
+    * you may either implement Python code, following http://wiki.ros.org/tf/TfUsingPython#TransformListener, or
+    * figure out how to use a command-line tool: `rosrun tf tf_echo`
 
 # Task 2: Fun with OpenCV
 
