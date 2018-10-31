@@ -12,6 +12,7 @@
   * [[Workshop 3 - ROS workspaces and actual coding]]
   * [[Workshop 4 - Git(Hub) workflows, Pull Requests, resolving conflicts]]
   * [[Workshop 5 - Continuous Integration and Unit Testing]]
-  * Workshops 6-13: Assignment Support
+  * [[Workshop 6 - TFs and Vision]]
+  * Workshops 7-13: Assignment Support
 
   
