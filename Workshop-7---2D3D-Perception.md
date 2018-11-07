@@ -1,4 +1,4 @@
-From now on, you should start working on your assignment. The workshop tasks for this week, however, are directly relevant to your assignments and should help you with your individual developments. First, download the [tutorial package](https://github.com/LCAS/CMP9767M/blob/master/workshops/cmp9767m_workshop7.tar.gz) and install it in your catkin workspace.
+From now on, you should start working on your assignment. The workshop tasks for this week, however, are directly relevant to your assignments and should help you with your individual developments. First, download the [tutorial package](/LCAS/CMP9767M/blob/master/workshops/cmp9767m_workshop7.tar.gz) and install it in your catkin workspace.
 
 # Task 1
 Run `image_geometry_1.py node` which projects a 3D point from camera to image coordinates. What camera coordinates (x,y) correspond to the image borders of the Kinect sensor, assuming only points on the ground plane (z=0.5)?
