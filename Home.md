@@ -13,6 +13,7 @@
   * [[Workshop 4 - Git(Hub) workflows, Pull Requests, resolving conflicts]]
   * [[Workshop 5 - Continuous Integration and Unit Testing]]
   * [[Workshop 6 - TFs and Vision]]
-  * Workshops 7-13: Assignment Support
+  * [[Workshop 7 - 2D&3D Perception]]
+  * Workshops 8-13: Assignment Support
 
   
