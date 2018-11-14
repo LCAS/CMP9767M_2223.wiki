@@ -12,7 +12,7 @@
         ros-kinetic-topic-tools \
         ros-kinetic-rqt-tf-tree
     ```
-* make sure to close all terminals and open them again
+* make sure to close all terminals and open them fresh after the update
 
 # Task 1: TF tree
 
