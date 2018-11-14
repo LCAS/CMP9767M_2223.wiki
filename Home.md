@@ -14,6 +14,7 @@
   * [[Workshop 5 - Continuous Integration and Unit Testing]]
   * [[Workshop 6 - TFs and Vision]]
   * [[Workshop 7 - 2D3D Perception]]
-  * Workshops 8-13: Assignment Support
+  * [[Workshop 8 - Localisation]]
+  * Workshops 9-13: Assignment Support
 
   
