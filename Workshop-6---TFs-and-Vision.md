@@ -12,6 +12,7 @@
         ros-kinetic-topic-tools \
         ros-kinetic-rqt-tf-tree
     ```
+* make sure to close all terminals and open them again
 
 # Task 1: TF tree
 
