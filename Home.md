@@ -16,6 +16,7 @@
   * [[Workshop 7 - 2D3D Perception]]
   * [[Workshop 8 - Localisation]]
   * [[Workshop 9 - Navigation - Part 1]]
-  * Workshops 10-13: Assignment Support
+  * [[Workshop 10 - Navigation - Part 2]]
+  * Workshops 11-13: Assignment Support
 
   
