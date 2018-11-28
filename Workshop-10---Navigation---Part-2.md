@@ -1,6 +1,6 @@
 You should continue working on your assignment this week. The workshop tasks below should help you in developing additional functionality for your individual projects. First, clone the repository in your workspace.
 
-Run our simulation environment. Then start the basic `move_base node` by issuing  `uol_cmp9767m_tutorial move_base.launch`. Run rviz and load the configuration file which sets up the planner visualisation for you: `uol_cmp9767m_tutorial/config/planners.rviz`.
+Run our simulation environment. Then start the basic `move_base` node by issuing  `uol_cmp9767m_tutorial move_base.launch`. Run rviz and load the configuration file which sets up the planner visualisation for you: `uol_cmp9767m_tutorial/config/planners.rviz`.
 
 # Task 1
 In rviz, issue 2D navigation goal commands and inspect the global trajectory. Place an obstacle in front of the robot and check if that affects the global path. Introduce global re-planning every 10 s (`planner_frequency` parameter) and note the differences in the planning behaviour. Inspect the optimisation potential in rviz.
