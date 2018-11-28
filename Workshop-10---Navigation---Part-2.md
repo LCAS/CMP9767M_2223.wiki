@@ -16,4 +16,4 @@ In rviz, issue 2D navigation goal commands and inspect the local trajectory. Cha
 Adjust the trajectory scoring mechanism. What are the optimal parameters for navigating with an obstacle in front of the robot?
 
 # Task 3
-Modify your Gazebo environment by placing additional static objects within the fenced perimeter. Follow the [gmapping tutorial](http://wiki.ros.org/slam_gmapping/Tutorials/MappingFromLoggedData) on building custom maps and create a new map of the environment. Use the created map with the map_server and try out global trajectory planning in the new environment.
+Modify your Gazebo environment by placing additional static objects within the fenced perimeter. Follow the [gmapping tutorial](http://wiki.ros.org/slam_gmapping/Tutorials/MappingFromLoggedData) on building custom maps and create a new map of the environment. Use the created map with `map_server` and try out global trajectory planning in the new environment.
