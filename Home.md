@@ -17,6 +17,7 @@
   * [[Workshop 8 - Localisation]]
   * [[Workshop 9 - Navigation - Part 1]]
   * [[Workshop 10 - Navigation - Part 2]]
-  * Workshops 11-13: Assignment Support
+  * [[Workshop 11 - Manipulation]]
+  * Workshops 12-13: Assignment Support
 
   
