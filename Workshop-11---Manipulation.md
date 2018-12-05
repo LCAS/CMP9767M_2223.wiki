@@ -51,7 +51,7 @@ rosrun intera_interface enable_robot.py -e
 rosrun intera_interface joint_trajectory_action_server.py
 ```
 
-- In a new terminal windows, run configured rviz with the MoveIt! Plugin:
+- In a new terminal windows, run rviz with the MoveIt! Plugin:
 ```
 ~/moveit_ws/intera.sh sim
 roslaunch sawyer_moveit_config sawyer_moveit.launch
