@@ -7,7 +7,7 @@ This tutorial will demonstrate a basic usage of the [MoveIt!](https://moveit.ros
 
 - Install all dependencies for the Sawyer’s SDK (Intera): `sudo apt-get install git-core python-argparse python-wstool python-vcstools python-rosdep ros-kinetic-control-msgs ros-kinetic-joystick-drivers ros-kinetic-xacro ros-kinetic-tf2-ros ros-kinetic-rviz ros-kinetic-cv-bridge ros-kinetic-actionlib ros-kinetic-actionlib-msgs ros-kinetic-dynamic-reconfigure ros-kinetic-trajectory-msgs ros-kinetic-rospy-message-converter ros-kinetic-joint-state-controller ros-kinetic-moveit`
 
- - Install all dependencies for Sawyer’s gazebo simulation: `sudo apt-get install gazebo7 ros-kinetic-qt-build ros-kinetic-gazebo-ros ros-kinetic-gazebo-ros-control ros-kinetic-gazebo-ros-pkgs ros-kinetic-ros-control ros-kinetic-control-toolbox ros-kinetic-realtime-tools ros-kinetic-ros-controllers ros-kinetic-xacro python-wstool ros-kinetic-tf-conversions ros-kinetic-kdl-parser ros-kinetic-sns-ik-lib`
+ - Install all dependencies for Sawyer’s gazebo simulation: `sudo apt-get install gazebo7 ros-kinetic-qt-build ros-kinetic-gazebo-ros ros-kinetic-gazebo-ros-control ros-kinetic-gazebo-ros-pkgs ros-kinetic-ros-control ros-kinetic-control-toolbox ros-kinetic-realtime-tools ros-kinetic-ros-controllers ros-kinetic-xacro python-wstool ros-kinetic-tf-conversions ros-kinetic-kdl-parser ros-kinetic-sns-ik-lib ros-kinetic-roslint`
 
 ## Installation
  - Create a new workspace so that it does not conflict with your Thorvald-related projects: e.g. 
