@@ -79,4 +79,4 @@ If you would like to restore your system to the original state, remove Gazebo 7 
 sudo apt-get remove --auto-remove "gazebo7*" "libgazebo7*" "ros-kinetic-gazebo7-*"
 sudo apt-get install ros-kinetic-uol-cmp9767m-base
 ```
-If there are any missing packages issue the following command from your original workspace: `rosdep install --from-paths src --ignore-src -r -y`.
+If there are any missing packages, issue the following command from your original workspace: `rosdep install --from-paths src --ignore-src -r -y`.
