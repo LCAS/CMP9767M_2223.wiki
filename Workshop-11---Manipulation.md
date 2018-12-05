@@ -12,8 +12,8 @@ This tutorial will demonstrate a basic usage of the [MoveIt!](https://moveit.ros
 ## Installation
  - Create a new workspace so that it does not conflict with your Thorvald-related projects: e.g. 
 ```
-mkdir ~moveit_ws/src -p
-cd ~moveit_ws/src
+mkdir ~/moveit_ws/src -p
+cd ~/moveit_ws/src
 catkin_init_workspace
 ```
 
