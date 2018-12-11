@@ -9,6 +9,7 @@ sudo apt-get remove ros-kinetic-uol-cmp9767m-base
 
 # Workshop Tasks
 ## Task 1 - Running Topological Navigation on Demo Map
+
 In this task, we will run the topological navigation demonstrated in the lecture. You will learn how a topological map is defined, how it is loaded to the mongodb, and making the robot move to different waypoints (nodes) using RVIZ.
 
 1. The topological map for the demo is available as `test.yaml` in `uol_cmp9767m_tutorial/maps/test.yaml`. Look at this file and understand how a topological map is specified.
@@ -21,9 +22,9 @@ In this task, we will run the topological navigation demonstrated in the lecture
     - `rosrun topological_utils load_yaml_map.py $(rospack find uol_cmp9767m_tutorial)/maps/test.yaml`
     - `rviz -d $(rospack find uol_cmp9767m_tutorial)/config/topo_nav.rviz`
     - Click on the green arrows at the nodes seen in `rviz` to send `topological_navigation` goals to the robot.
-    - *Optional*: Look at `rostopic list` to see that all robot related topics (including `move_base`) are now namespaced to `thorvald_001`. Look at different topics such as `/thorvald_001/topological_navigation/goal` and `/thorvald_001/move_base/goal` to see the topics being published when clicking on the green arrows in RVIZ.
+    - *Optional*: Look at `rostopic list` to see that all robot related topics (including `move_base`) are now namespaced to `thorvald_001`. Look at different topics such as `/thorvald_001/topological_navigation/goal` and `/thorvald_001/move_base/goal` to see the topics being published when clicking on the green arrows in `rviz`.
 
-## Task 2 - Modifying the Topological Map
+## Task 2 - Modifying the Topological Map (Optional)
 
 ## Task 3 - ROS Action - DoDishes Action Specification, Server and Client
 
@@ -42,4 +43,4 @@ An action specification (`DoDishes.action`) is in the `action` folder of package
     - Inspect `rosrun uol_cmp9767m_tutorial/scripts/do_dishes_server.py` and `rosrun uol_cmp9767m_tutorial/scripts/do_dishes_server.py` to see how an action service is created and executes when a goal is received, how a goal is sent from the client etc.
     - *Optional*: Modify these scripts, so that the goal will be sent with a `diswasher_id` (already in the DoDishesGoal.msg) and server will keep track of the total dishes done in each dishwasher_id and returns the `total_dishes_cleaned` for the `dishwasher_id` in the goal.
 
-## Task 4 - ROS Action - Action Client for Topological Navigation
+## Task 4 - ROS Action - Action Client for Topological Navigation (Optional)
