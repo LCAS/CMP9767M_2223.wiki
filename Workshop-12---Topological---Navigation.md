@@ -44,22 +44,28 @@ pose:
     w: 1.0
 add_close_nodes: false"
 ```
-2. Add edges between the new node (`WayPoint6`) and two existing nodes(`WayPoint0` and `WayPoint3`)
+2. Add uni-directional edge between the new node (`WayPoint6`) and an existing node (`WayPoint0`)
 ```
-rosservice call
-/topological_map_manager/add_edges_between_nodes "
+rosservice call /topological_map_manager/add_edges_between_nodes "
 origin: WayPoint0
 destination: WayPoint6
 action: move_base
 edge_id: WayPoint0_WayPoint6”
 ```
+3. Add bi-directional edge between the new node (`WayPoint6`) and an existing node (`WayPoint3`)
 ```
-rosservice call
-/topological_map_manager/add_edges_between_nodes "
+rosservice call /topological_map_manager/add_edges_between_nodes "
 origin: WayPoint6
 destination: WayPoint3
 action: move_base
 edge_id: WayPoint6_WayPoint3”
+```
+```
+rosservice call /topological_map_manager/add_edges_between_nodes "
+origin: WayPoint3
+destination: WayPoint6
+action: move_base
+edge_id: WayPoint3_WayPoint6”
 ```
 3. Visualise the map in `rviz`. Navigate the robot to the new node.
 
