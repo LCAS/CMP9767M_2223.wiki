@@ -24,7 +24,7 @@ In this task, we will run the topological navigation demonstrated in the lecture
     - Click on the green arrows at the nodes seen in `rviz` to send `topological_navigation` goals to the robot.
     - *Optional*: Look at `rostopic list` to see that all robot related topics (including `move_base`) are now namespaced to `thorvald_001`. Look at different topics such as `/thorvald_001/topological_navigation/goal` and `/thorvald_001/move_base/goal` to see the topics being published when clicking on the green arrows in `rviz`.
 
-## Task 2 - Modifying the Topological Map (Optional)
+## Task 2 - Modifying the Topological Map
 
 ## Task 3 - ROS Action - DoDishes Action Specification, Server and Client
 
