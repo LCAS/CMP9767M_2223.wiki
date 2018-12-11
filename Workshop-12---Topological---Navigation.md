@@ -1,5 +1,5 @@
 # Before you Start
-  1. You need the original `gazebo8-*` packages to work through the tasks here. Follow the [post-installation notes](https://github.com/LCAS/CMP9767M/wiki/Workshop-11---Manipulation#post-installation-notes) of Workshop 10 to reinstall them.
+  1. You need the original `gazebo8-*` packages to work through the tasks here. Follow the [post-installation notes](https://github.com/LCAS/CMP9767M/wiki/Workshop-11---Manipulation#post-installation-notes) of Workshop 11 to reinstall them.
   2. Pull the latest changes from `https://github.com/LCAS/cmp9767m` to your catkin workspace.
   3. There would be a conflict as you will have a binary of `uol_cmp9767m_base` installed in `/opt/ros/kinetic` and another one existing in your catkin workspace. As the necessary gazebo8 dependencies are installed now, you can safely remove the binary installation of `uol_cmp9767m_base`.
 ```
