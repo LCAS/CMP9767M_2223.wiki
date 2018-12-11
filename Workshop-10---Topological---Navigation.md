@@ -5,10 +5,23 @@
 ```
 sudo apt-get remove ros-kinetic-uol-cmp9767m-base
 ```
-  4. Go to the root directory of your catkin workspace and do a `catkin_make`.
+  4. Go to the root directory of your catkin workspace and do a `catkin_make`. Install new missing dependencies.
 
-# Tasks
+# Workshop Tasks
 ## Task 1 - Running Topological Navigation on Demo Map
+In this task, we will run the topological navigation demonstrated in the lecture. You will learn how a topological map is defined, how it is loaded to the mongodb, and making the robot move to different waypoints (nodes) using RVIZ.
+
+1. The topological map for the demo is available as `test.yaml` in `uol_cmp9767m_tutorial/maps/test.yaml`. Look at this file and understand how a topological map is specified.
+2. Create a folder (named `mongodb`) in your home directory. Your mongodb will store the database files for the demo in this directory.
+3. Launch the demo setup
+    - `roslaunch uol_cmp9767m_base thorvald_sim.launch`
+    - `roslaunch uol_cmp9767m_tutorial move_base_topo_nav.launch`
+    - `roslaunch uol_cmp9767m_tutorial topo_nav.launch`
+    - You will see some warnings in the terminal where you launched `topo_nav.launch` saying the pointset is not found in the `message_store`. This is because we haven't loaded the topological map to the mongodb yet. Once you do the next step, that warning should stop.
+    - `rosrun topological_utils load_yaml_map.py $(rospack find uol_cmp9767m_tutorial)/maps/test.yaml`
+    - `rviz -d $(rospack find uol_cmp9767m_tutorial)/config/topo_nav.rviz`
+    - Click on the green arrows at the nodes seen in `rviz` to send `topological_navigation` goals to the robot.
+    - *Optional*: Look at `rostopic list` to see that all robot related topics (including `move_base`) are now namespaced to `thorvald_001`. Look at different topics such as `/thorvald_001/topological_navigation/goal` and `/thorvald_001/move_base/goal` to see the topics being published when clicking on the green arrows in RVIZ.
 
 ## Task 2 - Modifying the Topological Map
 
@@ -27,6 +40,6 @@ An action specification (`DoDishes.action`) is in the `action` folder of package
     - `rosrun uol_cmp9767m_tutorial do_dishes_server.py`
     - `rosrun uol_cmp9767m_tutorial do_dishes_client.py`
     - Inspect `rosrun uol_cmp9767m_tutorial/scripts/do_dishes_server.py` and `rosrun uol_cmp9767m_tutorial/scripts/do_dishes_server.py` to see how an action service is created and executes when a goal is received, how a goal is sent from the client etc.
-    - Optional: Modify these scripts, so that the goal will be sent with a `diswasher_id` (already in the DoDishesGoal.msg) and server will keep track of the total dishes done in each dishwasher_id and returns the `total_dishes_cleaned` for the `dishwasher_id` in the goal.
+    - *Optional*: Modify these scripts, so that the goal will be sent with a `diswasher_id` (already in the DoDishesGoal.msg) and server will keep track of the total dishes done in each dishwasher_id and returns the `total_dishes_cleaned` for the `dishwasher_id` in the goal.
 
 ## Task 4 - ROS Action - Action Client for Topological Navigation
