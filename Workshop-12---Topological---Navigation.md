@@ -7,7 +7,11 @@ sudo apt-get remove ros-kinetic-uol-cmp9767m-base
 ```
   4. Go to the root directory of your catkin workspace and do a `catkin_make`. Install new missing dependencies.
 
-# Workshop Tasks
+# Aim
+
+In this workshop, we will learn about running LCAS topological navigation stack on our Thorvald simulation. We will also look into ROS actions, and writing our own action server and clients. Finally we will apply this knowledge (writing action clients) to create a client to topological navigation action of the robot.
+
+# Tasks
 ## Task 1 - Running Topological Navigation on Demo Map
 
 In this task, we will run the topological navigation demonstrated in the lecture. You will learn how a topological map is defined, how it is loaded to the mongodb, and making the robot move to different waypoints (nodes) using RVIZ.
