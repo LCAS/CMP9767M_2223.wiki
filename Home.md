@@ -18,7 +18,7 @@
   * [[Workshop 9 - Navigation - Part 1]]
   * [[Workshop 10 - Navigation - Part 2]]
   * [[Workshop 11 - Manipulation]]
-  * [[Workshop 12/13 - Topological - Navigation]]
+  * [[Workshop 12 - Topological - Navigation]]
   * Workshops 12/13: Assignment Support
 
   
