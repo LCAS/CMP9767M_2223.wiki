@@ -48,7 +48,7 @@ pose:
     w: 1.0
 add_close_nodes: false"
 ```
-2. Add uni-directional edge between the new node (`WayPoint6`) and an existing node (`WayPoint0`)
+2. Add uni-directional edge to the new node (`WayPoint6`) from an existing node (`WayPoint0`)
 ```
 rosservice call /topological_map_manager/add_edges_between_nodes "
 origin: WayPoint0
