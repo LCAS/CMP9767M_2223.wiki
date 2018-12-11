@@ -20,6 +20,6 @@ An action specification (`DoDishes.action`) is in the `action` folder of package
     - `rosrun uol_cmp9767m_tutorial do_dishes_server.py`
     - `rosrun uol_cmp9767m_tutorial do_dishes_client.py`
     - Inspect `rosrun uol_cmp9767m_tutorial/scripts/do_dishes_server.py` and `rosrun uol_cmp9767m_tutorial/scripts/do_dishes_server.py` to see how an action service is created and executes when a goal is received, how a goal is sent from the client etc.
-    - Optional: Modify these scripts, so that the goal will be sent with a `diswasher_id` (already in the DoDishesGoal.msg) and server will keep track of the total dishes done in each dishwasher_id.
+    - Optional: Modify these scripts, so that the goal will be sent with a `diswasher_id` (already in the DoDishesGoal.msg) and server will keep track of the total dishes done in each dishwasher_id and returns the `total_dishes_cleaned` for the `dishwasher_id` in the goal.
 
 # Task 4 - ROS Action - Action Client for Topological Navigation
