@@ -68,6 +68,10 @@ action: move_base
 edge_id: WayPoint3_WayPoint6”
 ```
 3. Visualise the map in `rviz`. Navigate the robot to the new node.
+4. *Optional*: Save the modified map as a yaml file.
+```
+rosrun topological_utils map_to_yaml.py test $(rospack find uol_cmp9767m_tutorial)/maps/test_mod.yaml
+```
 
 ## Task 3 - ROS Action - DoDishes Action Specification, Server and Client
 
@@ -87,3 +91,10 @@ An action specification (`DoDishes.action`) is in the `action` folder of package
     - *Optional*: Modify these scripts, so that the goal will be sent with a `diswasher_id` (already in the DoDishesGoal.msg) and server will keep track of the total dishes done in each dishwasher_id and returns the `total_dishes_cleaned` for the `dishwasher_id` in the goal.
 
 ## Task 4 - ROS Action - Action Client for Topological Navigation (Optional)
+
+In this task, you will create an action client that can send goals to the robot's topological navigation action. 
+
+1. Follow the steps in [Task 1](https://github.com/LCAS/CMP9767M/wiki/Workshop-12---Topological---Navigation#task-1---running-topological-navigation-on-demo-map) to launch the topological_navigation stack.
+2. In another terminal run `rosrun uol_cmp9767m_tutorial set_topo_nav_goal.py` and see what is happening. 
+3. Look at the script (uol_cmp9767m_tutorial/scritps/set_topo_nav_goal.py) to see how the goals are sent. Compare it with the script with action client to `do_dishes` action used in [Task 3](https://github.com/LCAS/CMP9767M/wiki/Workshop-10---Topological---Navigation#task-3---ros-action---dodishes-action-specification-server-and-client).
+4. *Optional*: Modify the script to send the robot to the new node added in 
