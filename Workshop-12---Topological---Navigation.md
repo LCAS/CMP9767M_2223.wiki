@@ -26,6 +26,43 @@ In this task, we will run the topological navigation demonstrated in the lecture
 
 ## Task 2 - Modifying the Topological Map
 
+We have already seen some service calls in the lecture about creating a new topological map directly into the mongodb, rather than loading a map file. In this task, we will use the same service calls to modify our existing topological map we used in [Task 1](https://github.com/LCAS/CMP9767M/wiki/Workshop-12---Topological---Navigation#task-1---running-topological-navigation-on-demo-map).
+
+1. In a terminal, add a node to the map
+```
+rosservice call /topological_map_manager/add_topological_node "
+name: WayPoint6
+pose:
+  position:
+    x: -2.0
+    y: -2.0
+    z: 0.0
+  orientation:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    w: 1.0
+add_close_nodes: false"
+```
+2. Add edges between the new node (`WayPoint6`) and two existing nodes(`WayPoint0` and `WayPoint3`)
+```
+rosservice call
+/topological_map_manager/add_edges_between_nodes "
+origin: WayPoint0
+destination: WayPoint6
+action: move_base
+edge_id: WayPoint0_WayPoint6”
+```
+```
+rosservice call
+/topological_map_manager/add_edges_between_nodes "
+origin: WayPoint6
+destination: WayPoint3
+action: move_base
+edge_id: WayPoint6_WayPoint3”
+```
+3. Visualise the map in `rviz`. Navigate the robot to the new node.
+
 ## Task 3 - ROS Action - DoDishes Action Specification, Server and Client
 
 An action specification (`DoDishes.action`) is in the `action` folder of package `uol_cmp9767m_tutorial`. Also two scripts (frst an action server and the second an action client), which use this action specification are provided. 
