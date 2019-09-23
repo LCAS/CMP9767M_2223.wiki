@@ -1,3 +1,15 @@
+# TASK 0 - Module Workshop Preparation
+
+1. First (Re-)Boot in Ubuntu if your machine is running Windows (or nothing at all): wait for boot loader to appear, press `arrow down` once and then press `return`.
+2. Login as user `computing`
+
+## Update and Install
+You may find a machine that hasn't got all the required packages installed. Simply do:
+    1. `sudo apt-get update && sudo apt-get upgrade`
+    2. `sudo apt-get install ros-kinetic-uol-cmp9767m-base` (if this latter resulted in error, there's a conflicting package installed, try `sudo apt-get purge "*gazebo*"` first, and then install again). _Yes, if this is the first time you install it, it'll take up to 10 minutes_
+    
+    _Step i. you should always run at the beginning of a session to ensure to have the latest release of any software (We will keep updating throughout the module)_
+
 # TASK 1 – READING EXERCISE (HOMEWORK)
 
 1.	Familiarise yourself with the module’s reading list at https://rl.talis.com/3/lincoln/lists/FCC723CB-819A-1C6B-2627-516956C7E48D.html
@@ -17,6 +29,13 @@ Whichever way you choose, this is already a typical example of how ROS is used i
 
 This task will require you to research some way to accomplish it on your own, but please discuss with your fellow students and the delivery team.
 
-# (Optional) TASK 4 - Install distribution on your own computer
+# TASK 4 - Launch the Thorvald Simulation
+
+Get to know your robot companion for this module: `roslaunch uol_cmp9767m_base thorvald-sim.launch`
+
+If this doesn't work, make sure you check TASK 0 again...
+
+
+# (Optional) TASK 5 - Install distribution on your own computer
 
 Consider installing Ubuntu and the L-CAS software on your own computer: https://github.com/LCAS/CMP9767M/wiki/useful-resources#install-the-l-cas-ubuntu-distribution-for-the-module-on-your-own-pc
