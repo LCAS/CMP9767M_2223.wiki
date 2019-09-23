@@ -10,15 +10,16 @@
   * [[Workshop 1 - Introduction and ROS Basics]]
 
 
-* LATER workshops
-  * [[Workshop 2 - ROS workspaces and actual coding]]
-  * [[Workshop 4 - Git(Hub) workflows, Pull Requests, resolving conflicts]]
-  * [[Workshop 5 - Continuous Integration and Unit Testing]]
-  * [[Workshop 6 - TFs and Vision]]
-  * [[Workshop 7 - 2D3D Perception]]
-  * [[Workshop 8 - Localisation]]
-  * [[Workshop 9 - Navigation - Part 1]]
-  * [[Workshop 10 - Navigation - Part 2]]
-  * [[Workshop 11 - Manipulation]]
-  * [[Workshop 12 - Topological - Navigation]]
-  * Workshops 12/13: Assignment Support
+* LATER workshops (not finalised)
+  * Week 2: [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
+  * Week 3: TFs, coordinates, etc
+  * Week 4: Intro to Vision [[Workshop 6 - TFs and Vision]]
+  * Week 5: BIG systems [[Introspect a complex ROS system]]
+  * Week 6: Localisation [[Workshop 8 - Localisation]]
+  * Week 7: Navigation [Workshop 9 - Navigation - Part 1]]
+  * Week 8: _Reading Week_
+  * Week 9: Mapping [[Workshop 10 - Navigation - Part 2]] _Assignment Support_
+  * Week 10: Topological Maps [[Workshop 12 - Topological - Navigation]] _Assignment Support_
+  * Week 11: Software Engineering bigger scale [[Workshop 4 - Git(Hub) workflows, Pull Requests, resolving conflicts]] / [[Workshop 5 - Continuous Integration and Unit Testing]] _Assignment Support_
+  * Week 12: A glimpse into the future (of ROS?) _Assignment Support_
+  * Week 13: Manipulation [[Workshop 11 - Manipulation]]
