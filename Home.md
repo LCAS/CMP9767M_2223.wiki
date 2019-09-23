@@ -11,7 +11,7 @@
 
 
 * LATER workshops
-  * [[Workshop 2 - ROS workspaces and actual coding]]
+  * [[Workshop 3 - ROS workspaces and actual coding]]
   * [[Workshop 4 - Git(Hub) workflows, Pull Requests, resolving conflicts]]
   * [[Workshop 5 - Continuous Integration and Unit Testing]]
   * [[Workshop 6 - TFs and Vision]]
