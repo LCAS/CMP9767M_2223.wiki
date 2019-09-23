@@ -10,7 +10,7 @@ sudo apt update && sudo apt upgrade
 
 # Task 1: Launch the Thorvald simulation
 
-Figure out how to do this and get some help if needed
+_How did we do this again??? Did you keep your notes from last time? You should put your code on github or the likes. And maybe add a `README.md` file that you keep adding to with all those needed commands?_
 
 # Task 2: Tutorial to create a ROS package 
 
