@@ -1,6 +1,6 @@
 # TASK 1 – READING EXERCISE (HOMEWORK)
 
-1.	Familiarise yourself with the module’s reading list at https://lincoln.rl.talis.com/lists/8B9035AF-B3DE-21ED-D79F-F01A6C52D556.html 
+1.	Familiarise yourself with the module’s reading list at https://rl.talis.com/3/lincoln/lists/FCC723CB-819A-1C6B-2627-516956C7E48D.html
 
 2.	Read chapter 2 of _Mahtani et al, “Effective Robotics Programming with ROS”_ (available on blackboard)
 
