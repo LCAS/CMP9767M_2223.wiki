@@ -7,6 +7,7 @@
 You may find a machine that hasn't got all the required packages installed. Simply do:
 1. `sudo apt-get update && sudo apt-get upgrade`
 2. `sudo apt-get install ros-kinetic-uol-cmp9767m-base` (if this latter resulted in error, there's a conflicting package installed, try `sudo apt-get purge "*gazebo*"` first, and then install again). _Yes, if this is the first time you install it, it'll take up to 10 minutes_
+3. run `source /opt/ros/kinetic/setup.bash` in any terminal window you want to use!
     
 _You should always execute Step 1. at the beginning of any workshop session to ensure you have the latest release of any software (We will keep updating throughout the module)_
 
