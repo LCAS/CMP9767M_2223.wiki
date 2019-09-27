@@ -8,11 +8,11 @@
 
 * Workshops
   * [[Workshop 1 - Introduction and ROS Basics]]
+  * Week 2: [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
 
 
 * LATER workshops (not finalised)
-  * Week 2: [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
-  * Week 3: TFs, coordinates, etc
+  * Week 3: TFs, coordinates, etc: [[Workshop 6 - TFs and Vision]]
   * Week 4: Intro to Vision [[Workshop 6 - TFs and Vision]]
   * Week 5: BIG systems [[Introspect a complex ROS system]]
   * Week 6: Localisation [[Workshop 8 - Localisation]]
