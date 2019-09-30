@@ -8,7 +8,7 @@
 
 * Workshops
   * [[Workshop 1 - Introduction and ROS Basics]]
-  * Week 2: [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
+  * [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
 
 
 * LATER workshops (not finalised)
