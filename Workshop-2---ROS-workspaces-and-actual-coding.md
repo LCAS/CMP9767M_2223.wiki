@@ -19,7 +19,16 @@ _How did we do this again??? Did you keep your notes from last time? You should 
 * Complete the `package.xml` with your own information,
 * Implement a simple Publisher/Subscriber as in Tutorials ["Writing a Simple Publisher and Subscriber"](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29) (You may skip over to Task 3 already if you are confident with this)
 
-# Task 3: Write a simple Python Controller
+# Task 3: Introspect Thorvald
+
+* find the topic to make the robot move, and make it move using `rostopic pub`!
+* using [RViz](http://wiki.ros.org/rviz) show the robot's
+    * laser scan
+    * tf tree
+    * image stream
+    * odometry 
+
+# Task 4: Write a simple Python Controller for Thorvald
 
 Here is what it should achieve:
 
