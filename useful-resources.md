@@ -24,7 +24,7 @@
   * [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
   * [Pro Git Free Book](https://git-scm.com/book/en/v2)
   * [Good git basic tutorial](https://git-scm.com/docs/gittutorial)
-  * [Lynda: Git Essentials](https://www.lynda.com/Git-tutorials/Git-Essential-Training/100222-2.html)
+  * [LinkedIn Learning on GIT](https://www.linkedin.com/learning/topics/git)
 * Testing
   * ROSTest: How to write unit tests using [rostest](http://wiki.ros.org/rostest)
   * [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software))
