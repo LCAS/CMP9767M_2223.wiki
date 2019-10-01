@@ -25,6 +25,7 @@
   * [Pro Git Free Book](https://git-scm.com/book/en/v2)
   * [Good git basic tutorial](https://git-scm.com/docs/gittutorial)
   * [LinkedIn Learning on GIT](https://www.linkedin.com/learning/topics/git)
+    * [GIT essentials](https://www.linkedin.com/learning/git-essential-training-the-basics/use-git-version-control-software-to-manage-project-code)
 * Testing
   * ROSTest: How to write unit tests using [rostest](http://wiki.ros.org/rostest)
   * [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software))
