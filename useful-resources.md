@@ -10,7 +10,7 @@
 
 # Python
 
-* [Python Cheat Sheet](Python_Cheat_Sheet.pdf)
+* [Python Cheat Sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
 * [Jupyter Tutorial Notebooks](https://github.com/jradcliffe5/Python-Lectures)
 * [Collection of free Python Courses](https://github.com/EbookFoundation/free-programming-books/blob/master/free-courses-en.md#python)
 
