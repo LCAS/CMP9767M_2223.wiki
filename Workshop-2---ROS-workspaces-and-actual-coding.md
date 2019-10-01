@@ -40,8 +40,10 @@ In addition, you should create a [ROS launch file](http://wiki.ros.org/roslaunch
 
 # Task 5: Code on GitHub (or where you want)
 
-* look at [[useful resources#software-engineering--version-control-system-git]]
+* look at [[useful resources#software-engineering--version-control-system-git]] if you don't know git workflows
+* *fork* https://github.com/LCAS/CMP9767M/ into your own github account (or if you don't use GitHub, clone it and push to your own git-based repository)
+* add your own package(s) to the repository and keep track of *all* developments there
 
-Please make sure you keep this implementation safe (i.e. commit it to github)
+_Always Please make sure you keep this implementation safe (i.e. commit it to github)_
 
 
