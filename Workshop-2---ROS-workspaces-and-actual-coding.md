@@ -44,6 +44,6 @@ In addition, you should create a [ROS launch file](http://wiki.ros.org/roslaunch
 * *fork* https://github.com/LCAS/CMP9767M/ into your own github account (or if you don't use GitHub, clone it and push to your own git-based repository)
 * add your own package(s) to the repository and keep track of *all* developments there
 
-_Always Please make sure you keep this implementation safe (i.e. commit it to github)_
+**Always Please make sure you keep this implementation safe (i.e. commit it to github)**
 
 
