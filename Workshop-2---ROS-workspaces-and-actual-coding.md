@@ -38,6 +38,10 @@ Here is what it should achieve:
 
 In addition, you should create a [ROS launch file](http://wiki.ros.org/roslaunch/XML) (e.g. as `<YOURPACKAGE>/launch/myrobot.launch`) that starts both the simulation and your component, as well as RViz to show the robot moving.
 
+# Task 5: Code on GitHub (or where you want)
+
+* look at [[useful resources#software-engineering--version-control-system-git]]
+
 Please make sure you keep this implementation safe (i.e. commit it to github)
 
 
