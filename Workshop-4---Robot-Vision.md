@@ -20,7 +20,7 @@
 * provide an image stream from a video file on topic `/camera/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=video.mp4 camera_name:=camera visualize:=true`
 * relay a topic (useful to link up two pipelines), e.g. `rosrun topic_tools relay /thorvald_001/kinect2_camera/hd/image_color_rect /camera/image_raw`
 * view image streams: `rqt_image_view`
-* measure the frequency of an image topic: `rostopic hz`
+* measure the frequency of an image topic: `rostopic hz <topic_name>`
 
 ## Coding practice in Python using `cv_bridge`
 
@@ -32,36 +32,35 @@
  
 ## Some OpenCV nodes readily available (it's about not reinventing the wheel, right?)
 
-* Look at http://wiki.ros.org/opencv_apps
+* Look at [http://wiki.ros.org/opencv_apps](http://wiki.ros.org/opencv_apps)
 * install with `sudo apt-get install ros-kinetic-opencv-apps`
 * e.g. run any of the following:
-	* `rosrun opencv_apps simple_flow image:=/cam/image_raw`
-	* `rosrun opencv_apps find_contours image:=/cam/image_raw`
+	* `rosrun opencv_apps simple_flow image:=/camera/image_raw`
+	* `rosrun opencv_apps find_contours image:=/camera/image_raw`
 	* always view output with `rqt_image_view`
 
-## Existing 2D Object Detector Tools based on local features
+## 2D Object Detection
 
-* read http://introlab.github.io/find-object/ and http://wiki.ros.org/find_object_2d
+### Local feature-based
+* read [http://introlab.github.io/find-object/](http://introlab.github.io/find-object/) and [http://wiki.ros.org/find_object_2d](http://wiki.ros.org/find_object_2d)
 * read about the feature detectors and descriptors used in the [OpenCV Documentation](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html)
 * install with `sudo apt-get install ros-kinetic-find-object-2d`
-* run as `rosrun find_object_2d find_object_2d image:=/cam/image_raw`
-* train objects and try different features
+* run as `rosrun find_object_2d find_object_2d image:=/camera/image_raw`
+* train different objects and try different features
 
+### YOLO
+First, read about [YOLO](https://pjreddie.com/darknet/yolo/), and even the original [paper](https://pjreddie.com/media/files/papers/yolo_1.pdf).
 
-## running Yolo (if you have time):
-
-First, read about [yolo](https://pjreddie.com/darknet/yolo/), and even the original [yolo paper](https://pjreddie.com/media/files/papers/yolo_1.pdf)
-
-1. clone into your workspace `git clone --recursive https://github.com/leggedrobotics/darknet_ros.git`
-1. install its depepndencies: `rosdep update; rosdep install --from-paths . -i -y`
-1. build it: `catkin_make`
-1. edit `./darknet_ros/darknet_ros/config/ros.yaml` to use the correct image topic, e.g.: 
+* clone into your workspace `git clone --recursive https://github.com/leggedrobotics/darknet_ros.git`
+* install its depepndencies: `rosdep update; rosdep install --from-paths . -i -y`
+* build it: `catkin_make`
+* edit `./darknet_ros/darknet_ros/config/ros.yaml` to use the correct image topic, e.g.: 
 	```
 	  camera_reading:
-	    topic: /cam/image_raw
+	    topic: /camera/image_raw
     	queue_size: 1
     ```
-1. source your workspace and run as `roslaunch darknet_ros darknet_ros.launch`
+* source your workspace and run as `roslaunch darknet_ros darknet_ros.launch`
 
 
 
