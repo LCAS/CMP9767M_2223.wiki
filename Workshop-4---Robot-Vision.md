@@ -1,4 +1,4 @@
-# Task 0: Update system
+# Preparations
 
 * Update: `sudo apt-get update && sudo apt-get upgrade`
 * Install today's packages: 
@@ -12,7 +12,7 @@
     ```
 * make sure to close all terminals and open them fresh after the update
 
-# Task 2: OpenCV and ROS
+# Task 1: OpenCV and ROS
 
 ## Streaming and viewing images
 
@@ -28,7 +28,7 @@
 * be inspired by the implementation of [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/kinetic/cmp3641m-code-fragments/scripts/opencv_bridge.py) and code some small piece of python code that subscribes to the simulated Kinect camera of your Thorvald robot, and e.g. masks out any green stuff in the image
 * (optional) also publish the result from the above operation
 
-# Task 3: More advanced CV
+# Task 2: More advanced CV
  
 ## Some OpenCV nodes readily available (it's about not reinventing the wheel, right?)
 
