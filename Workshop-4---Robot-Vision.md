@@ -62,7 +62,7 @@ First, read about [YOLO](https://pjreddie.com/darknet/yolo/), and even the origi
     ```
 * source your workspace and run as `roslaunch darknet_ros darknet_ros.launch`
 
-#Task 3: Image Geometry
+# Task 3: Image Geometry
 ## Camera to image projection
 Run `uol_cmp9767m_tutorial image_geometry_1.py node` which projects a 3D point from the camera to image coordinates. What camera coordinates (x,y) correspond to the image borders of the Kinect sensor, assuming only points on the ground plane (z=0.5)?
 
