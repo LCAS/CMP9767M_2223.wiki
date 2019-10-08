@@ -12,7 +12,6 @@
   * [[Workshop 3 - TFs and Sensors]]
 
 * LATER workshops (not finalised)
-  * Week 3: TFs, coordinates, etc: [[Workshop 6 - TFs and Vision]]
   * Week 4: Intro to Vision [[Workshop 4 - Robot Vision]]
   * Week 5: BIG systems [[Introspect a complex ROS system]]
   * Week 6: Localisation [[Workshop 8 - Localisation]]
