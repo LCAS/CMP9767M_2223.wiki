@@ -15,12 +15,25 @@
 * make sure to close all terminals and open them fresh after the update
 * __ALSO, THIS WEEK IS A GOOD TIME TO CATCH UP WITH PREVIOUS WEEKS IF YOU STILL HAVE TO!__
 
+# Task 1: Sensors
+
+* Try the new simulation environment (You will know how to start it, right?)
+* start rviz with a provided config: `rviz -d `rospack find uol_cmp9767m_base`/rviz/two_robots.rviz` (you may also then save your own config based on this one)
+* explore the different sensors in greater details. Find out what type of data they are and on which topics the publish.
+* make the robot move again and watch the output of the different sensors. 
+* (optional) if you managed a robot last week to roam and avoid obstacles, why not try two this time?
+
 # Task 1: TF tree
 
 1. Display the tf tree of the Thorvald robot, explain what a *frame* is (http://wiki.ros.org/tf might help, as might this [scientific paper](http://wiki.ros.org/Papers/TePRA2013_Foote?action=AttachFile&do=view&target=TePRA2013_Foote.pdf))
 1. find a way to display the position of the robot's Kinect camera (frame `thorvald_001/kinect2_rgb_optical_frame`) in global (`thorvald_001/odom`) coordinates
     * you may either implement Python code, following the [TranformListener example](http://wiki.ros.org/tf/TfUsingPython#TransformListener) or the [newer tutorials](http://wiki.ros.org/tf2/Tutorials/Writing%20a%20tf2%20listener%20%28Python%29), or
     * figure out how to use a command-line tool: `rosrun tf tf_echo`, `rosrun rqt_tf_tree rosrun rqt_tf_tree`
+1. Based on the given [`tf_listener.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/tf_listener.py) and on last week's [`mover.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/mover.py), devise your own Python code. 
+  * create a publisher that publishes `geometry_msgs/PoseStamped` messages at the position of the nearest laser scan and display them in Rviz. Some useful pointers:
+    * First, answer which frame the laser scans are in!
+    * If you wonder how to get from `ranges` to coordinates, the community is never far away: https://answers.ros.org/question/304562/x-y-and-z-coordinates-in-laserscan/
+    * For the fun of it, transform the `PoseStamped` from the robot that perceived it, into the `base_link` of the other robot and print on screen.
 
 # Sneak Peak (optional): Fun with OpenCV and ROS
 
