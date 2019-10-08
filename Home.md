@@ -9,7 +9,7 @@
 * Workshops
   * [[Workshop 1 - Introduction and ROS Basics]]
   * [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
-  * Week 3: TFs, coordinates, etc: [[Workshop 6 - TFs and Vision]]
+  * [[Workshop 3 - TFs and Sensors]]
 
 * LATER workshops (not finalised)
   * Week 3: TFs, coordinates, etc: [[Workshop 6 - TFs and Vision]]
