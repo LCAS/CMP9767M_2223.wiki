@@ -29,15 +29,14 @@
 1. find a way to display the position of the robot's Kinect camera (frame `thorvald_001/kinect2_rgb_optical_frame`) in global (`thorvald_001/odom`) coordinates
     * you may either implement Python code, following the [TranformListener example](http://wiki.ros.org/tf/TfUsingPython#TransformListener) or the given [`tf_listener.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/tf_listener.py), or
     * figure out how to use a command-line tool: `rosrun tf tf_echo`
-1. Based on the given [`tf_listener.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/tf_listener.py) and on last week's [`mover.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/mover.py), devise your own Python code. 
-  * create a publisher that publishes `geometry_msgs/PoseStamped` messages at the position of the nearest laser scan and display them in Rviz. Some useful pointers:
+1. Based on the given [`tf_listener.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/tf_listener.py) and on last week's [`mover.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/mover.py), devise your own Python code. Create a publisher that publishes `geometry_msgs/PoseStamped` messages at the position of the *closest* laser scan reading and display this pose in Rviz. Some useful pointers:
     * First, answer which frame the laser scans are in!
     * If you wonder how to get from `ranges` to coordinates, the community is never far away: https://answers.ros.org/question/304562/x-y-and-z-coordinates-in-laserscan/
-    * For the fun of it, transform the `PoseStamped` from the robot that perceived it, into the `base_link` of the other robot and print on screen.
+    * (*optional*) For the fun of it, transform the `PoseStamped` from the robot that perceived it, into the `base_link` of the other robot and print on screen.
 
 # Sneak Peak (optional): Fun with OpenCV and ROS
 
-THIS IS PURELY OPTIONAL. ONLY ENGAGE IF THE ABOVE ALL WORKS
+THIS IS PURELY OPTIONAL. ONLY ENGAGE IF THE ABOVE ALL WORKS. IT'S TO GIVE YOU SOMETHING TO EXPLORE FURTHER.
 
 ## providing an image stream and view it
 
