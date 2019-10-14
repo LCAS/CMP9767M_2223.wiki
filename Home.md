@@ -10,9 +10,9 @@
   * [[Workshop 1 - Introduction and ROS Basics]]
   * [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
   * [[Workshop 3 - TFs and Sensors]]
+  * [[Workshop 4 - Robot Vision]]
 
 * LATER workshops (not finalised)
-  * Week 4: Intro to Vision [[Workshop 4 - Robot Vision]]
   * Week 5: BIG systems [[Introspect a complex ROS system]]
   * Week 6: Localisation [[Workshop 8 - Localisation]]
   * Week 7: Navigation [Workshop 9 - Navigation - Part 1]]
