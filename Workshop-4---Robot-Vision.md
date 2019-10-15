@@ -66,7 +66,7 @@ First, read about [YOLO](https://pjreddie.com/darknet/yolo/), and even the origi
 
 # Task 3: Image Geometry
 
-First, make sure that you have a working copy of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder.
+First, make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder.
 
 ## Camera to image projection
 Run `uol_cmp9767m_tutorial image_geometry_1.py node` which projects a 3D point from the camera to image coordinates. What camera coordinates (x,y) correspond to the image borders of the Kinect sensor, assuming only points on the ground plane (z=0.5)?
