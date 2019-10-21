@@ -15,7 +15,6 @@ tar -xvf mcdm_workspace.tar.gz
 3) Install the software and all the dependencies
 
 ```
-rosinstall src /opt/ros/kinetic scitos.rosinstall?token=ABUL7VPDBXPA5GQGMJF3GCC5W4BZW
 rosdep update
 rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
 ```
