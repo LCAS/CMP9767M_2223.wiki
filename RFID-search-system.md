@@ -8,7 +8,8 @@
 
 ```
 cd ~/mcdm_ws
-wget https://raw.githubusercontent.com/LCAS/mcdm_experiments/master/scitos.rosinstall?token=ABUL7VPDBXPA5GQGMJF3GCC5W4BZW
+wget -- insert link to blackboard --
+tar -xvf repo_mcdm.tar
 ```
 
 3) Install the software and all the dependencies
