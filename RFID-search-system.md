@@ -7,15 +7,14 @@
 2) Download the required code for the workshop
 
 ```
-cd ~/mcdm_ws/src
-git clone https://github.com/MFernandezCarmona/mcdm_experiments.git
+cd ~/mcdm_ws
 wget https://raw.githubusercontent.com/MFernandezCarmona/mcdm_experiments/master/scitos.rosinstall
 ```
 
 3) Install the software and all the dependencies
 
 ```
-rosinstall . /opt/ros/kinetic scitos.rosinstall
+rosinstall src /opt/ros/kinetic scitos.rosinstall
 rosdep update
 rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
 ```
