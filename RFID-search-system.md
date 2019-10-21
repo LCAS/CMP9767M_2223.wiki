@@ -8,7 +8,7 @@
 
 ```
 cd ~/mcdm_ws
-wget https://raw.githubusercontent.com/MFernandezCarmona/mcdm_experiments/master/scitos.rosinstall
+wget https://raw.githubusercontent.com/LCAS/mcdm_experiments/master/scitos.rosinstall
 ```
 
 3) Install the software and all the dependencies
