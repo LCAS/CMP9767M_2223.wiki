@@ -11,6 +11,8 @@
   * [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
   * [[Workshop 3 - TFs and Sensors]]
   * [[Workshop 4 - Robot Vision]]
+  * [[Workshop 4 - Robot Vision]]
+  * Workshop 5: Introspection of a larger-scale ROS system ([[RFID search system]]) and catch-up on previous workshops
 
 * LATER workshops (not finalised)
   * Week 5: BIG systems [[Introspect a complex ROS system]]
