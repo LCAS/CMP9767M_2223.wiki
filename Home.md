@@ -14,7 +14,6 @@
   * Workshop 5: Introspection of a larger-scale ROS system ([[RFID search system]]) and catch-up on previous workshops
 
 * LATER workshops (not finalised)
-  * Week 5: BIG systems [[Introspect a complex ROS system]]
   * Week 6: Localisation [[Workshop 8 - Localisation]]
   * Week 7: Navigation [Workshop 9 - Navigation - Part 1]]
   * Week 8: _Reading Week_
