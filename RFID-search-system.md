@@ -9,7 +9,7 @@
 ```
 cd ~/mcdm_ws
 wget -- insert link to blackboard --
-tar -xvf repo_mcdm.tar
+tar -xvf mcdm_workspace.tar.gz
 ```
 
 3) Install the software and all the dependencies
