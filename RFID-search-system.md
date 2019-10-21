@@ -26,7 +26,7 @@ rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
 
 5) If no issues appeared in console, compile now the entire workspace
 
-`catkin build amtec -DCATKIN_ENABLE_TESTING=0 -DCMAKE_BUILD_TYPE=Debug`
+`catkin build -DCATKIN_ENABLE_TESTING=0 -DCMAKE_BUILD_TYPE=Debug`
 
 6) Source the environment and add it to the ~/.bashrc to export the code in any new shell
 
