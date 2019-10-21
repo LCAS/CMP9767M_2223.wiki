@@ -14,7 +14,7 @@ wget https://raw.githubusercontent.com/LCAS/mcdm_experiments/master/scitos.rosin
 3) Install the software and all the dependencies
 
 ```
-rosinstall src /opt/ros/kinetic scitos.rosinstall
+rosinstall src /opt/ros/kinetic scitos.rosinstall?token=ABUL7VPDBXPA5GQGMJF3GCC5W4BZW
 rosdep update
 rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
 ```
