@@ -2,24 +2,30 @@
 
 1) Create a workspace
 
-`mkdir -p ~/mcdm_ws/src/`
+`mkdir -p ~/mcdm_ws/`
 
 2) Download the required code for the workshop
 
 ```
 cd ~/mcdm_ws
-wget -- insert link to blackboard --
+# Download the workspace file from Blackboard 
 tar -xvf mcdm_workspace.tar.gz
 ```
 
 3) Install the software and all the dependencies
 
 ```
+sudo apt-get install python-catkin-tools
 rosdep update
 rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
+
+sudo apt-get install ros-kinetic-yaml-cpp-0-3  # missing in rfid_grid_map dependencies
+sudo apt-get install ros-kinetic-tf2-geometry-msgs # missing in mcdm_exploration_framework dependencies
+sudo apt-get install ros-kinetic-strands-movebase ros-kinetic-global-planner # missing in mcdm_experiment dependencies
+
 ```
 
-4) We need to compile the workspace. Let's start from the individual `amtec` pkg which is a bit problematic (causes are still unknown :P )
+4) We need to compile the workspace. Let's start from the individual `amtec` pkg which is a bit problematic (causes are still unknown :P ) and might need to be compiled twice. 
 
 `catkin build amtec -DCATKIN_ENABLE_TESTING=0 -DCMAKE_BUILD_TYPE=Debug`
 
@@ -30,7 +36,7 @@ rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
 6) Source the environment and add it to the ~/.bashrc to export the code in any new shell
 
 ```
-source ~/mcdm_ws/devel/setup/bash
+source ~/mcdm_ws/devel/setup.bash
 echo "source ~/mcdm_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
