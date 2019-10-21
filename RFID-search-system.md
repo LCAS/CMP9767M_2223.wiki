@@ -49,7 +49,7 @@ Everything should be smooth at this point.
 
 ### Let's explore efficiently
 
-The objective is to explore the environment not in a random way but following a policy. In order to do so, we use our Next-Best-Sense algorithm!
+The objective is to explore the environment not in a random way but following a policy. In order to do so, we use our Next-Best-Sense algorithm (for a better grasp have a look [here](https://docs.google.com/presentation/d/12lQCWwqHaXvM4YlQlnVauH3UrahTbrLmync8eNLku2c/edit?usp=sharing)!
 
 `roslaunch mcdm_exploration_framework pure.launch`
 
