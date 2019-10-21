@@ -18,11 +18,6 @@ tar -xvf mcdm_workspace.tar.gz
 sudo apt-get install python-catkin-tools
 rosdep update
 rosdep install -y --from-paths src --ignore-src --rosdistro kinetic
-
-sudo apt-get install ros-kinetic-yaml-cpp-0-3  # missing in rfid_grid_map dependencies
-sudo apt-get install ros-kinetic-tf2-geometry-msgs # missing in mcdm_exploration_framework dependencies
-sudo apt-get install ros-kinetic-strands-movebase ros-kinetic-global-planner # missing in mcdm_experiment dependencies
-
 ```
 
 4) We need to compile the workspace. Let's start from the individual `amtec` pkg which is a bit problematic (causes are still unknown :P ) and might need to be compiled twice. 
