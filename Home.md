@@ -1,21 +1,24 @@
-**Welcome to the CMP9767M wiki!**
+# Welcome to the CMP9767M wiki!**
 
+## General Resources 
 * Check the CMP9767M Blackboard page!
 * Gitter Chatroom: https://gitter.im/lcas-teaching/CMP9767M 
 * [[useful resources]]
 * [[FAQ]]
 
 
-* Workshops
-  * [[Workshop 1 - Introduction and ROS Basics]]
-  * [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
-  * [[Workshop 3 - TFs and Sensors]]
-  * [[Workshop 4 - Robot Vision]]
-  * Workshop 5: Introspection of a larger-scale ROS system ([[RFID search system]]) and catch-up on previous workshops
-    * Manuel and Riccardo will show you how to run their research system, implemented in ROS
-    * But make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs and Sensors]] and [[Workshop 4 - Robot Vision]] if you haven't completed them. The system Manual and Riccardo are showing you is a bigger, integrated ROS architecture, clearly going beyond the scope of your assessment, but probably helping you to understand the overall ROS concept better and have some examples of launch files, etc.
+## Workshops
+* [[Workshop 1 - Introduction and ROS Basics]]
+* [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
+* [[Workshop 3 - TFs and Sensors]]
+* [[Workshop 4 - Robot Vision]]
+* Workshop 5: Introspection of a larger-scale ROS system ([[RFID search system]]) and catch-up on previous workshops
+  * Manuel and Riccardo will show you how to run their research system, implemented in ROS
+  * But make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs and Sensors]] and [[Workshop 4 - Robot Vision]] if you haven't completed them. The system Manual and Riccardo are showing you is a bigger, integrated ROS architecture, clearly going beyond the scope of your assessment, but probably helping you to understand the overall ROS concept better and have some examples of launch files, etc.
 
 ***
+
+**IGNORE THESE OUTDATED BITS**
 
 * LATER workshops (not finalised)
   * Week 6: Localisation [[Workshop 8 - Localisation]]
