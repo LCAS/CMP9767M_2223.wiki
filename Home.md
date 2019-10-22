@@ -12,6 +12,10 @@
   * [[Workshop 3 - TFs and Sensors]]
   * [[Workshop 4 - Robot Vision]]
   * Workshop 5: Introspection of a larger-scale ROS system ([[RFID search system]]) and catch-up on previous workshops
+    * Manuel and Riccardo will show you how to run their research system, implemented in ROS
+    * But make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs and Sensors]] and [[Workshop 4 - Robot Vision]] if you haven't completed them. The system Manual and Riccardo are showing you is a bigger, integrated ROS architecture, clearly going beyond the scope of your assessment, but probably helping you to understand the overall ROS concept better and have some examples of launch files, etc.
+
+***
 
 * LATER workshops (not finalised)
   * Week 6: Localisation [[Workshop 8 - Localisation]]
