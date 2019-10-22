@@ -1,4 +1,4 @@
-# Welcome to the CMP9767M wiki!**
+# Welcome to the CMP9767M wiki!
 
 ## General Resources 
 * Check the CMP9767M Blackboard page!
