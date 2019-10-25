@@ -22,3 +22,5 @@
       roslaunch uol_cmp9767m_base thorvald-sim.launch obstacles:=true second_robot:=true
 
   ![](sim_complex.png)
+
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/MPMHnVZvOYo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
