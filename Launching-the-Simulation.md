@@ -23,4 +23,4 @@
 
   ![](sim_complex.png)
 
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/MPMHnVZvOYo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  Also available as [video](https://youtu.be/MPMHnVZvOYo0).
