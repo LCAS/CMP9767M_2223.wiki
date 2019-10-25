@@ -4,6 +4,7 @@
  
       roslaunch uol_cmp9767m_base thorvald-sim.launch obstacles:=false second_robot:=false
 
+  ![](sim_simple.png)
   This is also the default, so can be launched also as
 
       roslaunch uol_cmp9767m_base thorvald-sim.launch
@@ -19,3 +20,5 @@
 * Realistic environment _with_ obstacles, two robots:
  
       roslaunch uol_cmp9767m_base thorvald-sim.launch obstacles:=true second_robot:=true
+
+  ![](sim_complex.png)
