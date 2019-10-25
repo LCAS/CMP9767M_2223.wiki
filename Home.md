@@ -5,6 +5,7 @@
 * Gitter Chatroom: https://gitter.im/lcas-teaching/CMP9767M 
 * [[useful resources]]
 * [[FAQ]]
+* [[Launching the Simulation]]
 
 
 ## Workshops
