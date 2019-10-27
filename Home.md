@@ -9,15 +9,21 @@
 
 
 ## Workshops
+
+### Week 1
 * [[Workshop 1 - Introduction and ROS Basics]]
+### Week 2
 * [[Workshop 2 - ROS workspaces and actual coding]], basics of SE
+### Week 3
 * [[Workshop 3 - TFs and Sensors]]
+### Week 4
 * [[Workshop 4 - Robot Vision]]
-* Workshop 5: Introspection of a larger-scale ROS system ([[RFID search system]]) and catch-up on previous workshops
+### Week 5
+* Introspection of a larger-scale ROS system ([[RFID search system]]) and catch-up on previous workshops
   * Manuel and Riccardo will show you how to run their research system, implemented in ROS
   * But make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs and Sensors]] and [[Workshop 4 - Robot Vision]] if you haven't completed them. The system Manual and Riccardo are showing you is a bigger, integrated ROS architecture, clearly going beyond the scope of your assessment, but probably helping you to understand the overall ROS concept better and have some examples of launch files, etc.
-* Week 6: 
-  * Check out the newly released simulations in [[Launching the Simulation]], and compare it to the assignment brief on blackboard. Discuss what specific focus you want your system to have (perception, navigation, coordination) and explore the simulation options.
+### Week 6
+* Check out the newly released simulations in [[Launching the Simulation]], and compare it to the assignment brief on blackboard. Discuss what specific focus you want your system to have (perception, navigation, coordination) and explore the simulation options.
 
 ***
 
