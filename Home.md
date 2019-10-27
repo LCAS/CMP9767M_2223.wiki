@@ -23,7 +23,7 @@
 
 * LATER workshops (not finalised)
   * Week 6: Localisation [[Workshop 8 - Localisation]]
-  * Week 7: Navigation [Workshop 9 - Navigation - Part 1]]
+  * Week 7: Navigation [[Workshop 9 - Navigation - Part 1]]
   * Week 8: _Reading Week_
   * Week 9: Mapping [[Workshop 10 - Navigation - Part 2]] _Assignment Support_
   * Week 10: Topological Maps [[Workshop 12 - Topological - Navigation]] _Assignment Support_
