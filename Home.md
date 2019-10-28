@@ -23,8 +23,10 @@
   * Manuel and Riccardo will show you how to run their research system, implemented in ROS
   * But make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs and Sensors]] and [[Workshop 4 - Robot Vision]] if you haven't completed them. The system Manual and Riccardo are showing you is a bigger, integrated ROS architecture, clearly going beyond the scope of your assessment, but probably helping you to understand the overall ROS concept better and have some examples of launch files, etc.
 ### Week 6
-* Check out the newly released simulations in [[Launching the Simulation]], and compare it to the assignment brief on blackboard. Discuss what specific focus you want your system to have (perception, navigation, coordination) and explore the simulation options.
+* [[Workshop 6 - Localisation]]
+* Assignment: check out the newly released simulations in [[Launching the Simulation]], and compare it to the assignment brief on Blackboard. Discuss what specific focus you want your system to have (perception, navigation, coordination) and explore the simulation options.
 
+<!---
 ***
 
 **IGNORE THESE OUTDATED BITS**
@@ -38,3 +40,5 @@
   * Week 11: Software Engineering bigger scale [[Workshop 4 - Git(Hub) workflows, Pull Requests, resolving conflicts]] / [[Workshop 5 - Continuous Integration and Unit Testing]] _Assignment Support_
   * Week 12: A glimpse into the future (of ROS?) _Assignment Support_
   * Week 13: Manipulation [[Workshop 11 - Manipulation]]
+-->
+
