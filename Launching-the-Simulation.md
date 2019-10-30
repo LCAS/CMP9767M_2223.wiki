@@ -23,6 +23,6 @@
 
   ![](sim_complex.png)
 
-* If you intend to run a real localisation system (e.g. amcl) rather than relying on the simulated one then set `fake_localization:=false`.
+* If you intend to run a real localisation system (e.g. amcl) based on maps then set `fake_localization:=false map_server:=true`.
 
   Also available as [video](https://youtu.be/MPMHnVZvOYo0).
