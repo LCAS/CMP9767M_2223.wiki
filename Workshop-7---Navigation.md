@@ -9,10 +9,10 @@ In the simulator, place an obstacle in front of the robot and issue a navigation
 
 In `move_base_example.launch`, change the localisation method to `fake_localization`. How does the operation of the robot in the presence of obstacles is influenced by this change?
 
-# Task 2 - Global Planner
+# Task 2 - Global planner
 In rviz, issue 2D navigation goal commands and inspect the global trajectory. Place an obstacle in front of the robot and check if that affects the global path. Introduce global re-planning every 10 s (`planner_frequency` parameter) and note the differences in the planning behaviour. Inspect the optimisation potential in rviz.
 
-Compare carrot planner and global_planner by specifying a goal which lays in an obstacle. Does the experiment confirm the presented material during the lecture?
+Compare carrot planner and global_planner by specifying a goal which lays in an obstacle. What is the difference in the robot's behaviour?
 
 Compare the trajectories resulting from Dijkstra and A* search strategies.
 
