@@ -25,6 +25,8 @@
 ### Week 6
 * [[Workshop 6 - Localisation]]
 * Assignment: check out the newly released simulations in [[Launching the Simulation]], and compare it to the assignment brief on Blackboard. Discuss what specific focus you want your system to have (perception, navigation, coordination) and explore the simulation options.
+### Week 7
+* [[Workshop 7 - Navigation]]
 
 <!---
 ***
