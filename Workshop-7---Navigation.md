@@ -1,6 +1,12 @@
-You should continue working on your assignment this week. The workshop tasks below should help you in developing additional functionality for your individual projects. 
+# Preparations
 
-Run our simulation environment. Then start the basic `move_base node` by issuing  `uol_cmp9767m_tutorial move_base.launch`. Run rviz and add the following visualisations: map, global and local cost maps, global and local trajectories, robot footprint and scan. You can now send a robot from the rviz interface to any place by specifying 2D Nav Goal. If you are confident with setting up rviz visualisations, you can alternatively load a configuration file which sets up the planner visualisation for you: `uol_cmp9767m_tutorial/config/planners.rviz`.
+* You should continue working on your assignment this week. The workshop tasks below should help you in developing additional functionality for your individual projects. 
+
+* Update: `sudo apt-get update && sudo apt-get upgrade`
+
+* Make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder.
+
+* Run our simulation environment. Then start the basic `move_base node` by issuing  `uol_cmp9767m_tutorial move_base.launch`. Run rviz and add the following visualisations: map, global and local cost maps, global and local trajectories, robot footprint and scan. You can now send a robot from the rviz interface to any place by specifying 2D Nav Goal. If you are confident with setting up rviz visualisations, you can alternatively load a configuration file which sets up the planner visualisation for you: `uol_cmp9767m_tutorial/config/planners.rviz`.
 
 # Task 1 - Obstacle avoidance
 Navigate close to the map borders and investigate if the robot can operate safely in the presence of borders. Inspect the `config/costmap_common_parameter.yaml` file and change the values for `global_inflation` layer such that the robot does not get stuck near the walls.
