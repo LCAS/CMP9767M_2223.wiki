@@ -22,7 +22,7 @@ Navigate close to the map borders and investigate if the robot can operate safel
 
 In the simulator, place an obstacle in front of the robot and issue a navigation goal in a straight line behind the obstacle. Note the behaviour of the robot. Change values of the `local_inflation_layer` and `obstacle_layer` to assure safe operation of the robot in the presence of local obstacles.
 
-In `move_base_example.launch`, change the localisation method to `fake_localization`. How does the operation of the robot in the presence of obstacles is influenced by this change?
+In `move_base_example.launch`, change the localisation method to `amcl_localization`. How does the operation of the robot in the presence of obstacles is influenced by this change?
 
 # Task 2 - Global planner
 In rviz, issue 2D navigation goal commands and inspect the global trajectory. Place an obstacle in front of the robot and check if that affects the global path. Introduce global re-planning every 10 s (`planner_frequency` parameter) and note the differences in the planning behaviour. Inspect the optimisation potential in rviz.
