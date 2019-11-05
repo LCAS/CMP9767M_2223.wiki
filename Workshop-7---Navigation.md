@@ -4,6 +4,15 @@
 
 * Update: `sudo apt-get update && sudo apt-get upgrade`
 
+* Install today's packages: 
+    ```
+    sudo apt-get install \
+        ros-kinetic-robot-localization \
+        ros-kinetic-topological-navigation \
+        ros-kinetic-amcl \
+        ros-kinetic-fake-localization \
+        ros-kinetic-carrot-planner
+    ```
 * Make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder.
 
 * Run our simulation environment `roslaunch uol_cmp9767m_base thorvald-sim.launch map_server:=true`. Then start the basic `move_base node` by issuing  `uol_cmp9767m_tutorial move_base.launch`. Run rviz and add the following visualisations: map, global and local cost maps, global and local trajectories, robot footprint and scan. You can now send a robot from the rviz interface to any place by specifying 2D Nav Goal. If you are confident with setting up rviz visualisations, you can alternatively load a configuration file which sets up the planner visualisation for you: `uol_cmp9767m_tutorial/config/planners.rviz`.
