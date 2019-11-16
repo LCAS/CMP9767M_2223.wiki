@@ -11,6 +11,6 @@
 * Run rviz and add the following visualisations: robot_model and map.
 * Launch the mapping script `roslaunch uol_cmp9767m_tutorial mapping.launch`. The script allows you to use move_base to drive the robot around. Now, map the environment by driving the robot around.
 * When you are satisfied with the results, save the map by issuing `rosrun map_server map_saver -f mymap`. It is a good practice to store the maps in the `maps` folder: create one in `uol_cmp9767m_tutorial` and move the resulting map files (*.yaml and *.pgm).
-* Next time, when you launch your move_base script, you can use the newly created map by issuing `roslaunch uol_cmp9767m_tutorial move_base.launch map_file:=`rospack find uol_cmp9767m_tutorial`/maps/mymap.yaml`.
+* Next time, when you launch your move_base script, you can use the newly created map by issuing ``roslaunch uol_cmp9767m_tutorial move_base.launch map_file:=`rospack find uol_cmp9767m_tutorial`/maps/mymap.yaml``.
 # Task 2
 * Setup the `move_base` launch file with AMCL localisation and compare the localisation and navigation results when using the original and newly created map. 
