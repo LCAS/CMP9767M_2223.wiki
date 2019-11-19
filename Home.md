@@ -28,7 +28,7 @@
 ### Week 7
 * [[Workshop 7 - Navigation]]
 ### Week 9
-* [[Workshop 9 - Mapping]]
+* [[Workshop 8 - Mapping]]
 
 <!---
 ***
