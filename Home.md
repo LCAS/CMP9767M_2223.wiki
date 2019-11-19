@@ -27,8 +27,8 @@
 * Assignment: check out the newly released simulations in [[Launching the Simulation]], and compare it to the assignment brief on Blackboard. Discuss what specific focus you want your system to have (perception, navigation, coordination) and explore the simulation options.
 ### Week 7
 * [[Workshop 7 - Navigation]]
-### Week 8
-* [[Workshop 8 - Mapping]]
+### Week 9
+* [[Workshop 9 - Mapping]]
 
 <!---
 ***
