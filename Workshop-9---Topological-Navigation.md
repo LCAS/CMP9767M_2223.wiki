@@ -1,18 +1,13 @@
-# Before you Start
-  1. You need the original `gazebo8-*` packages to work through the tasks here. Follow the [post-installation notes](https://github.com/LCAS/CMP9767M/wiki/Workshop-11---Manipulation#post-installation-notes) of Workshop 11 to reinstall them.
-  2. Pull the latest changes from `https://github.com/LCAS/cmp9767m` to your catkin workspace.
-  3. There would be a conflict as you will have a binary of `uol_cmp9767m_base` installed in `/opt/ros/kinetic` and another one existing in your catkin workspace. As the necessary gazebo8 dependencies are installed now, you can safely remove the binary installation of `uol_cmp9767m_base`.
-```
-sudo apt-get remove ros-kinetic-uol-cmp9767m-base
-```
-  4. Go to the root directory of your catkin workspace and do a `catkin_make`. Install new missing dependencies.
+# Preparations
 
-# Aim
+* You should continue working on your assignment this week. The workshop tasks below should help you in developing additional functionality for your individual projects. 
 
-In this workshop, we will learn about running LCAS topological navigation stack on our Thorvald simulation. We will also look into ROS actions, and writing our own action server and clients. Finally we will apply this knowledge (writing action clients) to create a client to topological navigation action of the robot.
+* Update: `sudo apt-get update && sudo apt-get upgrade`
+* Install gmapping: `sudo apt-get install ros-kinetic-gmapping`
 
-# Tasks
-## Task 1 - Running Topological Navigation on Demo Map
+* Make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder.
+
+# Task 1 - Running Topological Navigation on Demo Map
 
 In this task, we will run the topological navigation demonstrated in the lecture. You will learn how a topological map is defined, how it is loaded to the mongodb, and making the robot move to different waypoints (nodes) using RVIZ.
 
@@ -26,11 +21,10 @@ In this task, we will run the topological navigation demonstrated in the lecture
     - `rosrun topological_utils load_yaml_map.py $(rospack find uol_cmp9767m_tutorial)/maps/test.yaml`
     - `rviz -d $(rospack find uol_cmp9767m_tutorial)/config/topo_nav.rviz`
     - Click on the green arrows at the nodes seen in `rviz` to send `topological_navigation` goals to the robot.
-    - *Optional*: Look at `rostopic list` to see that all robot related topics (including `move_base`) are now namespaced to `thorvald_001`. Look at different topics such as `/thorvald_001/topological_navigation/goal` and `/thorvald_001/move_base/goal` to see the topics being published when clicking on the green arrows in `rviz`.
 
 ## Task 2 - Modifying the Topological Map
 
-We have already seen some service calls in the lecture about creating a new topological map directly into the mongodb, rather than loading a map file. In this task, we will use the same service calls to modify our existing topological map we used in [Task 1](https://github.com/LCAS/CMP9767M/wiki/Workshop-12---Topological---Navigation#task-1---running-topological-navigation-on-demo-map).
+We have already seen some service calls in the lecture about creating a new topological map directly into the mongodb, rather than loading a map file. In this task, we will use the same service calls to modify the existing topological map we used in [Task 1](https://github.com/LCAS/CMP9767M/wiki/Workshop-12---Topological---Navigation#task-1---running-topological-navigation-on-demo-map).
 
 1. In a terminal, add a node to the map
 ```
