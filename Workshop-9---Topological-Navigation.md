@@ -12,19 +12,19 @@
 In this task, we will run the topological navigation demonstrated in the lecture. You will learn how a topological map is defined, how it is loaded to the mongodb, and making the robot move to different waypoints (nodes) using RVIZ.
 
 1. The topological map for the demo is available as `test.yaml` in `uol_cmp9767m_tutorial/maps/test.yaml`. Look at this file and understand how a topological map is specified.
-2. Create a folder (named `mongodb`) in your home directory. Your mongodb will store the database files for the demo in this directory.
+2. Create a folder (named `mongodb`) in your home directory. Your mongodb will store the database files for the demo in this directory. This step is required only once.
 3. Launch the demo setup
     - `roslaunch uol_cmp9767m_base thorvald-sim.launch`
     - `roslaunch uol_cmp9767m_tutorial move_base_topo_nav.launch`
     - `roslaunch uol_cmp9767m_tutorial topo_nav.launch`
     - You will see some warnings in the terminal where you launched `topo_nav.launch` saying the pointset is not found in the `message_store`. This is because we haven't loaded the topological map to the mongodb yet. Once you do the next step, that warning should stop.
-    - `rosrun topological_utils load_yaml_map.py $(rospack find uol_cmp9767m_tutorial)/maps/test.yaml`
+    - `rosrun topological_utils load_yaml_map.py $(rospack find uol_cmp9767m_tutorial)/maps/test.yaml`. This step is required only once.
     - `rviz -d $(rospack find uol_cmp9767m_tutorial)/config/topo_nav.rviz`
     - Click on the green arrows at the nodes seen in `rviz` to send `topological_navigation` goals to the robot.
 
 ## Task 2 - Modifying the Topological Map
 
-We have already seen some service calls in the lecture about creating a new topological map directly into the mongodb, rather than loading a map file. In this task, we will use the same service calls to modify the existing topological map we used in [Task 1](https://github.com/LCAS/CMP9767M/wiki/Workshop-12---Topological---Navigation#task-1---running-topological-navigation-on-demo-map).
+We have already seen some service calls in the lecture about creating a new topological map directly into the mongodb, rather than loading a map file. In this task, we will use the same service calls to modify the existing topological map we used in Task 1.
 
 1. In a terminal, add a node to the map
 ```
