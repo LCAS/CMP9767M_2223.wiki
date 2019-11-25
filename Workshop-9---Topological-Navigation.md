@@ -71,9 +71,18 @@ edge_id: WayPoint3_WayPoint6”
 rosrun topological_utils map_to_yaml.py test $(rospack find uol_cmp9767m_tutorial)/maps/test_mod.yaml
 ```
 
-## Task 3 - ROS Action - DoDishes Action Specification, Server and Client
+## Task 3 - ROS Action - Action Client for Topological Navigation (Optional)
 
-An action specification (`DoDishes.action`) is in the `action` folder of package `uol_cmp9767m_tutorial`. Also two scripts (frst an action server and the second an action client), which use this action specification are provided. 
+In this task, you will create an action client that can send goals to the robot's topological navigation action. 
+
+1. Follow the steps in Task 1 to launch the topological_navigation stack.
+2. In another terminal run `rosrun uol_cmp9767m_tutorial set_topo_nav_goal.py` and see what is happening. 
+3. Look at the script (uol_cmp9767m_tutorial/scritps/set_topo_nav_goal.py) to see how the goals are sent. 
+4. Modify the script to send the robot to the new node added in Task 2.
+
+## Task 4 - ROS Actions (optional)
+
+An action specification (`DoDishes.action`) is in the `action` folder of package `uol_cmp9767m_tutorial`. Also two scripts (first an action server and the second an action client), which use this action specification are provided. 
 
 1. You have to enable the action specification by modifying `CMakeLists.txt` and `package.xml` files. Search for lines with "`For DoDishesAction: uncomment the following lines`" and uncomment the lines just below it.
   - Go to the root of your catkin workspace in a terminal and do a `catkin_make install`
@@ -86,13 +95,5 @@ An action specification (`DoDishes.action`) is in the `action` folder of package
     - `rosrun uol_cmp9767m_tutorial do_dishes_server.py`
     - `rosrun uol_cmp9767m_tutorial do_dishes_client.py`
     - Inspect `rosrun uol_cmp9767m_tutorial/scripts/do_dishes_server.py` and `rosrun uol_cmp9767m_tutorial/scripts/do_dishes_server.py` to see how an action service is created and executes when a goal is received, how a goal is sent from the client etc.
-    - *Optional*: Modify these scripts, so that the goal will be sent with a `diswasher_id` (already in the DoDishesGoal.msg) and server will keep track of the total dishes done in each dishwasher_id and returns the `total_dishes_cleaned` for the `dishwasher_id` in the goal.
+    - Modify these scripts, so that the goal will be sent with a `diswasher_id` (already in the DoDishesGoal.msg) and server will keep track of the total dishes done in each dishwasher_id and returns the `total_dishes_cleaned` for the `dishwasher_id` in the goal.
 
-## Task 4 - ROS Action - Action Client for Topological Navigation (Optional)
-
-In this task, you will create an action client that can send goals to the robot's topological navigation action. 
-
-1. Follow the steps in [Task 1](https://github.com/LCAS/CMP9767M/wiki/Workshop-12---Topological---Navigation#task-1---running-topological-navigation-on-demo-map) to launch the topological_navigation stack.
-2. In another terminal run `rosrun uol_cmp9767m_tutorial set_topo_nav_goal.py` and see what is happening. 
-3. Look at the script (uol_cmp9767m_tutorial/scritps/set_topo_nav_goal.py) to see how the goals are sent. Compare it with the script with action client to `do_dishes` action used in [Task 3](https://github.com/LCAS/CMP9767M/wiki/Workshop-10---Topological---Navigation#task-3---ros-action---dodishes-action-specification-server-and-client).
-4. *Optional*: Modify the script to send the robot to the new node added in [Task 2](https://github.com/LCAS/CMP9767M/wiki/Workshop-12---Topological---Navigation#task-2---modifying-the-topological-map).
