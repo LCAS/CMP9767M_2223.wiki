@@ -80,7 +80,7 @@ In this task, you will create an action client that can send goals to the robot'
 3. Look at the script (uol_cmp9767m_tutorial/scritps/set_topo_nav_goal.py) to see how the goals are sent. 
 4. Modify the script to send the robot to the new node added in Task 2.
 
-## Task 4 - ROS Actions (optional)
+# Task 4 - ROS Actions (optional)
 
 An action specification (`DoDishes.action`) is in the `action` folder of package `uol_cmp9767m_tutorial`. Also two scripts (first an action server and the second an action client), which use this action specification are provided. 
 
