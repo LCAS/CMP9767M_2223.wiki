@@ -7,7 +7,7 @@
 
 * Make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder.
 
-# Task 1 - Running Topological Navigation on Demo Map
+# Task 1 - Map Demo
 
 In this task, we will run the topological navigation demonstrated in the lecture. You will learn how a topological map is defined, how it is loaded to the mongodb, and making the robot move to different waypoints (nodes) using RVIZ.
 
@@ -22,7 +22,7 @@ In this task, we will run the topological navigation demonstrated in the lecture
     - `rviz -d $(rospack find uol_cmp9767m_tutorial)/config/topo_nav.rviz`
     - Click on the green arrows at the nodes seen in `rviz` to send `topological_navigation` goals to the robot.
 
-## Task 2 - Modifying the Topological Map
+# Task 2 - Map Modifications
 
 We have already seen some service calls in the lecture about creating a new topological map directly into the mongodb, rather than loading a map file. In this task, we will use the same service calls to modify the existing topological map we used in Task 1.
 
@@ -71,7 +71,7 @@ edge_id: WayPoint3_WayPoint6”
 rosrun topological_utils map_to_yaml.py test $(rospack find uol_cmp9767m_tutorial)/maps/test_mod.yaml
 ```
 
-## Task 3 - ROS Action - Action Client for Topological Navigation (Optional)
+# Task 3 - Action Client
 
 In this task, you will create an action client that can send goals to the robot's topological navigation action. 
 
