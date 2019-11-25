@@ -29,6 +29,8 @@
 * [[Workshop 7 - Navigation]]
 ### Week 9
 * [[Workshop 8 - Mapping]]
+### Week 10
+* [[Workshop 9 - Topological Navigation]]
 
 <!---
 ***
