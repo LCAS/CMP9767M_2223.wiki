@@ -19,7 +19,7 @@ In this task, we will run the topological navigation demonstrated in the lecture
 1. The topological map for the demo is available as `test.yaml` in `uol_cmp9767m_tutorial/maps/test.yaml`. Look at this file and understand how a topological map is specified.
 2. Create a folder (named `mongodb`) in your home directory. Your mongodb will store the database files for the demo in this directory.
 3. Launch the demo setup
-    - `roslaunch uol_cmp9767m_base thorvald_sim.launch`
+    - `roslaunch uol_cmp9767m_base thorvald-sim.launch`
     - `roslaunch uol_cmp9767m_tutorial move_base_topo_nav.launch`
     - `roslaunch uol_cmp9767m_tutorial topo_nav.launch`
     - You will see some warnings in the terminal where you launched `topo_nav.launch` saying the pointset is not found in the `message_store`. This is because we haven't loaded the topological map to the mongodb yet. Once you do the next step, that warning should stop.
