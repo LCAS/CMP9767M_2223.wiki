@@ -36,15 +36,20 @@ Look at https://guides.github.com/introduction/git-handbook/ and Find the Sectio
 
 __Note:__ You *may* use your fork of https://github.com/LCAS/CMP9767M as the basis for your submission...
 
+# Task 3: Work on your assignment
 
-# Task 3: run a rostest
+... and at the end of today, make sure you have it on github! Or wherever you host your code.
+
+---
+
+# Sneak Peek: Task 5: run a rostest
 
 1. Clone your fork of the CMP9767M repository locally
 1. Pull in the changes from upstream, i.e., pull from https://github.com/LCAS/CMP9767M.git (research how to do it, e.g. read [this](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-an-upstream-repository-into-your-fork) )
 1. Run the `simple-test.py` and understand what it does
 1. Run the `testme.test` ROS test
 
-# Optional Task 4: write your own unit test
+# Sneak Peek: Optional Task 6: write your own unit test
 
 1. Look at https://github.com/steup/Ros-Test-Example/tree/master/src/python_test and understand it
 1. Look at https://github.com/LCAS/CMP9767M/tree/master/uol_cmp9767m_base/tests and understand it
