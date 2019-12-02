@@ -31,6 +31,8 @@
 * [[Workshop 8 - Mapping]]
 ### Week 10
 * [[Workshop 9 - Topological Navigation]]
+### Week 11
+* [[Software Engineering Principles in Robotics]]
 
 <!---
 ***
