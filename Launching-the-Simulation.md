@@ -7,7 +7,7 @@
   ![](sim_simple.png)
   First two parameters are also the default, so can be launched also as
 
-      roslaunch uol_cmp9767m_base thorvald-sim.launch fake_localization:=true
+      roslaunch uol_cmp9767m_base thorvald-sim.launch fake_localisation:=true
 
 * Simple environment _without_ obstacles, two robots, and fake localisation:
  
