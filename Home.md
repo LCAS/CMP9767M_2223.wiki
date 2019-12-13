@@ -33,6 +33,8 @@
 * [[Workshop 9 - Topological Navigation]]
 ### Week 11
 * [[Software Engineering Principles in Robotics]]
+### Week 13
+* [[Workshop 12 - Manipulation]]
 
 <!---
 ***
