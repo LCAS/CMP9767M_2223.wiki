@@ -4,7 +4,7 @@
 * [ROS community](https://answers.ros.org/)
 * [ROS stackoverflow](https://stackoverflow.com/questions/tagged/ros)
 * Module Reading List
-* Using the [L-CAS software repository](https://github.com/LCAS/rosdistro/wiki#the-l-cas-build-farm) at home (only for ROS _kinetic_ on Ubuntu 16.04LTS)
+* Using the [L-CAS software repository](https://github.com/LCAS/rosdistro/wiki#the-l-cas-build-farm) at home (only for ROS _melodic_ on Ubuntu 18.04LTS)
 * [ROS Cheat Sheet](ROScheatsheet_catkin.pdf)
 * [[Typical workflows]]
 
@@ -36,7 +36,7 @@
 * Make sure you install [Ubuntu 18.04LTS 64bit](http://releases.ubuntu.com/18.04/)
 * Install the L-CAS Ubuntu distribution as explained here: https://github.com/LCAS/rosdistro/wiki#the-l-cas-build-farm 
   * To make your life as easy as possible, here is an automated way to install everything necessary: https://github.com/LCAS/rosdistro/wiki#batch-install
-* try `sudo apt-get install ros-kinetic-desktop ros-kinetic-uol-cmp9767m-base`
+* try `sudo apt-get install ros-melodic-desktop ros-melodic-uol-cmp9767m-base`
 
 # Thorvald Tips and Tricks
 

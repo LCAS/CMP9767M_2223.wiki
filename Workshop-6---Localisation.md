@@ -6,9 +6,9 @@
 * Install today's packages: 
     ```
     sudo apt-get install \
-        ros-kinetic-robot-localization \
-        ros-kinetic-topological-navigation \
-        ros-kinetic-amcl
+        ros-melodic-robot-localization \
+        ros-melodic-topological-navigation \
+        ros-melodic-amcl
     ```
 * Make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder.
 

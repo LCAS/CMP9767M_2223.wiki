@@ -1,6 +1,6 @@
 # TASK 0 - Module Workshop Preparation (*if* you are in the labs, different at home)
 
-1. First (Re-)Boot in Ubuntu if your machine is running Windows (or nothing at all): wait for boot loader to appear, press `arrow down` once and then press `return`.
+1. First (Re-)Boot in Ubuntu 18.04 if your machine is running Windows (or nothing at all): wait for boot loader to appear, press `arrow down` once and then press `return`.
 2. Login as user `computing`
 
 ## Update and Install
@@ -39,4 +39,4 @@ If this doesn't work, make sure you check TASK 0 again...
 
 # (Optional) TASK 5 - Install distribution on your own computer
 
-Consider installing Ubuntu and the L-CAS software on your own computer: https://github.com/LCAS/CMP9767M/wiki/useful-resources#install-the-l-cas-ubuntu-distribution-for-the-module-on-your-own-pc
+Consider installing Ubuntu 18.04 and the L-CAS software on your own computer: https://github.com/LCAS/CMP9767M/wiki/useful-resources#install-the-l-cas-ubuntu-distribution-for-the-module-on-your-own-pc

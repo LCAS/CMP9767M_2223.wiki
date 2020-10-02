@@ -30,4 +30,4 @@
 
 # Troubleshooting
 
-* Make sure the outdated gazebo is removed: `sudo apt-get purge ros-kinetic-gazebo-*`
+* Make sure the outdated gazebo is removed: `sudo apt-get purge ros-melodic-gazebo-*`
