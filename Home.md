@@ -2,7 +2,7 @@
 
 ## General Resources 
 * Check the CMP9767M Blackboard page!
-* Gitter Chatroom: https://gitter.im/lcas-teaching/CMP9767M 
+* Check our [MS Teams team](https://teams.microsoft.com/l/channel/19%3a95a3fe1275474da79a6abcaee8c923a1%40thread.tacv2/General?groupId=87edef01-0533-4a66-8ecb-9fac0699d01d&tenantId=952e47c4-05de-4282-83af-5f4b46b1628f) (Access limited to UoL students)
 * [[useful resources]]
 * [[FAQ]]
 * [[Launching the Simulation]]
