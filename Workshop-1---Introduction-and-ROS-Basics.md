@@ -13,7 +13,7 @@ _You should always execute Step 1. at the beginning of any workshop session to e
 
 # TASK 1 – READING EXERCISE (HOMEWORK)
 
-1.	Familiarise yourself with the module’s reading list at https://rl.talis.com/3/lincoln/lists/FCC723CB-819A-1C6B-2627-516956C7E48D.html
+1.	Familiarise yourself with the module’s reading list at https://rl.talis.com/3/lincoln/lists/57655075-1B58-2CEA-DC84-43FEFCA0BEBB.html?lang=en-GB
 
 2.	Read chapter 2 of _Mahtani et al, “Effective Robotics Programming with ROS”_ (available on blackboard)
 
