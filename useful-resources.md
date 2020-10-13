@@ -40,4 +40,4 @@
 
 # Thorvald Tips and Tricks
 
-* simple keyboard teleop with Thorvald simulation: `rosrun turtlebot_teleop turtlebot_teleop_key /turtlebot_teleop/cmd_vel:=/twist_mux/cmd_vel`
+* simple keyboard teleop with Thorvald simulation: `rosrun key_teleop key_teleop.py key_vel:=/thorvald_001/teleop_joy/cmd_vel` (you may have to install it first: `sudo apt-get install ros-melodic-key-teleop`)
