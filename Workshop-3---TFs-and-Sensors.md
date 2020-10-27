@@ -18,8 +18,12 @@
 # Task 1: Sensors (fairly quick, no more than 15 minutes on this!)
 
 * Try the new simulation environment (You will know how to start it, right?)
-* start rviz with a provided config: `rviz -d `rospack find uol_cmp9767m_base`/rviz/two_robots.rviz` (you may also then save your own config based on this one)
-* explore the different sensors in greater details. Find out what type of data they are and on which topics the publish.
+* start rviz with a provided config: 
+
+      rviz -d `rospack find uol_cmp9767m_base`/rviz/two_robots.rviz
+
+  (you may also then save your own config based on this one)
+* explore the different sensors in greater details. Find out what type of data they are and on which topics they publish.
 * make the robot move again and watch the output of the different sensors. 
 * (optional) if you managed a robot last week to roam and avoid obstacles, why not try two this time?
 
@@ -33,6 +37,7 @@
     * First, answer which frame the laser scans are in!
     * If you wonder how to get from `ranges` to coordinates, the community is never far away: https://answers.ros.org/question/304562/x-y-and-z-coordinates-in-laserscan/
     * (*optional*) For the fun of it, transform the `PoseStamped` from the robot that perceived it, into the `base_link` of the other robot and print on screen.
+1. *(also somewhat optional):* Roam the field and call the ROS service (`/spray`) any time you see something green on the floor. 
 
 # Sneak Peak (optional): Fun with OpenCV and ROS
 
