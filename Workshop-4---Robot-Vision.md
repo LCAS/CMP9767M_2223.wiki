@@ -17,7 +17,7 @@
 # Task 1: Introspect bags from the real system shown in the lecture
 
 * Familiarise yourself with the [`rosbag` command](http://wiki.ros.org/rosbag)
-* download a bag from XXX
+* download a bag from [https://lcas.lincoln.ac.uk/nextcloud/index.php/s/9bbHJXkSPKQ7Xgi](https://lcas.lincoln.ac.uk/nextcloud/index.php/s/9bbHJXkSPKQ7Xgi). It contains a recording from one of our research robots at our strawberry test farm at Riseholme campus.
 
 
 # Task 2: OpenCV and ROS
