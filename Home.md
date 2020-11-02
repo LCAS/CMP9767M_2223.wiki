@@ -17,11 +17,10 @@
 ### Week 3
 * [[Workshop 3 - TFs and Sensors]]
 ### Week 4
-* [[Workshop 4 - Robot Vision]]
-### Week 5
-* Introspection of a larger-scale ROS system ([[RFID search system]]) and catch-up on previous workshops
-  * Manuel and Riccardo will show you how to run their research system, implemented in ROS
-  * But make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs and Sensors]] and [[Workshop 4 - Robot Vision]] if you haven't completed them. The system Manual and Riccardo are showing you is a bigger, integrated ROS architecture, clearly going beyond the scope of your assessment, but probably helping you to understand the overall ROS concept better and have some examples of launch files, etc.
+* [[Workshop 4 - Robot Vision]] and Introspection of a larger-scale ROS system
+### Week 5 (enhancement week)
+Use this week to catch up on your workshop task and decide on the general topic of your assignment.
+Make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs and Sensors]] if you haven't completed them. 
 ### Week 6
 * [[Workshop 6 - Localisation]]
 * Assignment: check out the newly released simulations in [[Launching the Simulation]], and compare it to the assignment brief on Blackboard. Discuss what specific focus you want your system to have (perception, navigation, coordination) and explore the simulation options.
