@@ -14,23 +14,28 @@
     ```
 * make sure to close all terminals and open them fresh after the update
 
-# Task 1: OpenCV and ROS
+# Task 1: Introspect bags from the real system shown in the lecture
+
+* Familiarise yourself with the [`rosbag` command](http://wiki.ros.org/rosbag)
+* download a bag from XXX
+
+
+# Task 2: OpenCV and ROS
 
 ## Streaming and viewing images
 
-* provide an image stream from a live camera on topic `/camera/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=/dev/video0 camera_name:=camera visualize:=true`
-* provide an image stream from a video file on topic `/camera/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=video.mp4 camera_name:=camera visualize:=true`
-* relay a topic (useful to link up two pipelines), e.g. `rosrun topic_tools relay /thorvald_001/kinect2_camera/hd/image_color_rect /camera/image_raw`
-* view image streams: `rqt_image_view`
+* launch the simulator as before
+* view image streams: `rqt_image_view` (e.g. visualise the camera's image from topic `/thorvald_001/kinect2_camera/hd/image_color_rect`)
 * measure the frequency of an image topic: `rostopic hz <topic_name>`
 
 ## Coding practice in Python using `cv_bridge`
 
 * create a catkin package `my_opencv_test`, which should depend on `cv_bridge` and `rospy` (remember how to do that?)
 * be inspired by the implementation of [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/kinetic/cmp3103m-code-fragments/scripts/opencv_bridge.py) and code some small piece of python code that subscribes to the simulated Kinect camera of your Thorvald robot, and e.g. masks out any green stuff in the image. For masking out, the OpenCV function [`inRange`](https://docs.opencv.org/3.4/da/d97/tutorial_threshold_inRange.html) can be quite handy as also used in [this code](https://github.com/LCAS/teaching/blob/42132582719f52c6e941b2d7eb372715a530f856/cmp3103m-code-fragments/scripts/color_contours.py#L33-L35)
-* (optional) also publish the result from the above operation
+* (optional) also publish and visualise the result from the above operation
+* (optional) have the robot roaming (see the provided [`mover.py`](https://github.com/LCAS/CMP9767M/blob/4d673e60f6cc7a95aa0361c1faf268d95579e195/uol_cmp9767m_tutorial/scripts/mover.py#L31-L39) example to create a roaming robot, if you don't have your own implementation yet) and call the service `/spray` when it sees something green.
 
-# Task 2: More advanced CV
+# Task 3: More advanced CV
  
 ## Some OpenCV nodes readily available (it's about not reinventing the wheel, right?)
 
