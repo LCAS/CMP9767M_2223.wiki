@@ -69,7 +69,7 @@ First, read about [YOLO](https://pjreddie.com/darknet/yolo/), and even the origi
     ```
 * source your workspace and run as `roslaunch darknet_ros darknet_ros.launch`
 
-# Task 3: Image Geometry
+# Task 4: Image Geometry
 
 First, make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder.
 
@@ -82,7 +82,7 @@ Run `uol_cmp9767m_tutorial image_geometry_2.py` node. Note the coordinates of th
 ## Image to world projection
 Change the orientation of the Kinect camera such it faces forward pointing at the ground at 45-degree angle (see `urdf/sensors.xarco` file and `kinect2_cam_or`, `kinect2_cam_op` and `kinect2_cam_oy` properties). Re-project the central pixel of the camera into a 3d ray and then calculate the distance from the centre of the sensor to the ground (see for example [ray vs plane intersection tutorial](https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-plane-and-ray-disk-intersection)). Calculate the coordinates of the ground point in the camera coordinates and then transform the point into the robot frame.
 
-# Task 4: 3D Vision with PCL
+# Task 5: 3D Vision with PCL
 Explore pcl_ros functionality by running the following examples:
  * Publish a static transform between the base_link and pcd_link at 10 Hz (e.g. `tf static_transform_publisher 0 0 0 0 0 0 base_link pcd_link 10`).
  * Setup a `pcd_to_pointcloud` node to generate a point cloud based on the provided pcd file (`uol_cmp9767m_tutorial/models/ism_train_wolf.pcd`) in the `pcd_link` frame with 1Hz frequency
