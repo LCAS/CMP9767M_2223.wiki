@@ -55,6 +55,7 @@
 * install with `sudo apt-get install ros-melodic-find-object-2d`
 * run as `rosrun find_object_2d find_object_2d image:=/camera/image_raw`
 * train different objects and try different features
+* _optional_: download the bag file from [https://lcas.lincoln.ac.uk/nextcloud/index.php/s/QQ3fTkYdoD4biaz](https://lcas.lincoln.ac.uk/nextcloud/index.php/s/QQ3fTkYdoD4biaz) and use it as an image source
 
 ### YOLO
 First, read about [YOLO](https://pjreddie.com/darknet/yolo/), and even the original [paper](https://pjreddie.com/media/files/papers/yolo_1.pdf).
