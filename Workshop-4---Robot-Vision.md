@@ -18,7 +18,8 @@
 
 * Familiarise yourself with the [`rosbag` command](http://wiki.ros.org/rosbag)
 * download a bag from [https://lcas.lincoln.ac.uk/nextcloud/index.php/s/9bbHJXkSPKQ7Xgi](https://lcas.lincoln.ac.uk/nextcloud/index.php/s/9bbHJXkSPKQ7Xgi). It contains a recording from one of our research robots at our strawberry test farm at Riseholme campus.
-
+* play back this bag in a loop (use `rosbag play -h` to understand the command line parameters)
+* Use `rostopic echo`, `rviz` and `rqt_tf_tree` to introspect the topics in the bag. 
 
 # Task 2: OpenCV and ROS
 
