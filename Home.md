@@ -22,18 +22,23 @@
 Use this week to catch up on your workshop task and decide on the general topic of your assignment.
 Make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs and Sensors]] if you haven't completed them. 
 ### Week 6
-* [[Workshop 6 - Localisation]]
+* [[Workshop 4 - Robot Vision]] continuation, focus on geometry and 3D
 * Assignment: check out the newly released simulations in [[Launching the Simulation]], and compare it to the assignment brief on Blackboard. Discuss what specific focus you want your system to have (perception, navigation, coordination) and explore the simulation options.
 ### Week 7
+* [[Workshop 6 - Localisation]]
+### Week 8
 * [[Workshop 7 - Navigation]]
+* Assignment: progress milestone, show us what you've got!
 ### Week 9
 * [[Workshop 8 - Mapping]]
-### Week 10
-* [[Workshop 9 - Topological Navigation]]
+### Week 10 (enhancement week)
 ### Week 11
-* [[Software Engineering Principles in Robotics]]
-### Week 13
+* [[Workshop 9 - Topological Navigation]]
+### Week 12
 * [[Workshop 12 - Manipulation]]
+### Week 13
+* [[Software Engineering Principles in Robotics]]
+### Week 14 (Q&A)
 
 <!---
 ***
