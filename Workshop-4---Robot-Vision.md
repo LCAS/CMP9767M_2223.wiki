@@ -37,7 +37,14 @@
 * (optional) have the robot roaming (see the provided [`mover.py`](https://github.com/LCAS/CMP9767M/blob/4d673e60f6cc7a95aa0361c1faf268d95579e195/uol_cmp9767m_tutorial/scripts/mover.py#L31-L39) example to create a roaming robot, if you don't have your own implementation yet) and call the service `/spray` when it sees something green.
 
 # Task 3: More advanced CV
- 
+## providing an image stream and view it
+
+* provide an image stream from live camera on topic `/camera/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=/dev/video0 camera_name:=camera visualize:=true`
+* provide an image stream from a video file on topic `/camera/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=video.mp4 camera_name:=camera visualize:=true`
+* relay a topic (useful to feed link up two pipelines), e.g. `rosrun topic_tools relay /thorvald_001/kinect2_camera/hd/image_color_rect /camera/image_raw`
+* view image streams: `rqt_image_view` or in rviz
+* measure the frequency of an image topic: `rostopic hz`
+
 ## Some OpenCV nodes readily available (it's about not reinventing the wheel, right?)
 
 * Look at [http://wiki.ros.org/opencv_apps](http://wiki.ros.org/opencv_apps)
