@@ -10,7 +10,9 @@
         ros-melodic-uol-cmp9767m-base \
         ros-melodic-uol-cmp9767m-tutorial \
         ros-melodic-find-object-2d \
-        ros-melodic-video-stream-opencv 
+        ros-melodic-video-stream-opencv \
+        ros-melodic-image-view
+
     ```
 * make sure to close all terminals and open them fresh after the update
 
