@@ -7,6 +7,9 @@
     ```
     sudo apt-get install \
         ros-melodic-robot-localization \
+        ros-melodic-thorvald \
+        ros-melodic-velodyne-description \
+        ros-melodic-kinect2-description \
         ros-melodic-topological-navigation \
         ros-melodic-amcl
     ```
