@@ -3,8 +3,12 @@
 * You should continue working on your assignment this week. The workshop tasks below should help you in developing additional functionality for your individual projects. 
 
 * Update: `sudo apt-get update && sudo apt-get upgrade`
-* Install gmapping: `sudo apt-get install ros-melodic-gmapping`
-
+* Install today's packages:
+    ```
+    sudo apt-get install \
+        ros-melodic-gmapping \
+        ros-melodic-robot-pose-publisher
+    ``` 
 * Make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder.
 
 # Task 1 - Map Demo
