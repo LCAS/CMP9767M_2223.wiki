@@ -61,14 +61,14 @@ rosservice call /topological_map_manager/add_edges_between_nodes "
 origin: WayPoint6
 destination: WayPoint3
 action: move_base
-edge_id: WayPoint6_WayPoint3”
+edge_id: WayPoint6_WayPoint3"
 ```
 ```
 rosservice call /topological_map_manager/add_edges_between_nodes "
 origin: WayPoint3
 destination: WayPoint6
 action: move_base
-edge_id: WayPoint3_WayPoint6”
+edge_id: WayPoint3_WayPoint6"
 ```
 3. Visualise the map in `rviz`. Navigate the robot to the new node.
 4. *Optional*: Save the modified map as a yaml file.
