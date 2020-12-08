@@ -53,7 +53,7 @@ rosservice call /topological_map_manager/add_edges_between_nodes "
 origin: WayPoint0
 destination: WayPoint6
 action: move_base
-edge_id: WayPoint0_WayPoint6”
+edge_id: WayPoint0_WayPoint6"
 ```
 3. Add bi-directional edge between the new node (`WayPoint6`) and an existing node (`WayPoint3`)
 ```
