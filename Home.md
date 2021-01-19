@@ -37,8 +37,7 @@ Make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs
 ### Week 12
 * [[Workshop 12 Manipulation (MoveIt)]]
 ### Week 13
-* [[Software Engineering Principles in Robotics]]
-### Week 14 (Q&A)
+* [[Software Engineering Principles in Robotics]] (but mostly: finalise your assessment)
 
 <!---
 ***
