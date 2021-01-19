@@ -34,7 +34,6 @@ Look at https://guides.github.com/introduction/git-handbook/ and Find the Sectio
 1. check out `week_11` again
 1. merge `week_11_sidetrack` into `week_11` (you'll have a conflict to resolve)
 
-__Note:__ You *may* use your fork of https://github.com/LCAS/CMP9767M as the basis for your submission...
 
 # Task 3: Work on your assignment
 
