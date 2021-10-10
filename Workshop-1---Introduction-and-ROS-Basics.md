@@ -1,4 +1,4 @@
-# TASK 0 - Module Workshop Preparation (*if* you are in the labs, different at home)
+# TASK 0 - Module Workshop Preparation 
 
 1. First (Re-)Boot in Ubuntu 18.04 if your machine is running Windows (or nothing at all): wait for boot loader to appear, press `arrow down` once and then press `return`.
 2. Login as user `computing`
@@ -13,9 +13,9 @@ _You should always execute Step 1. at the beginning of any workshop session to e
 
 # TASK 1 – READING EXERCISE (HOMEWORK)
 
-1.	Familiarise yourself with the module’s reading list at https://rl.talis.com/3/lincoln/lists/57655075-1B58-2CEA-DC84-43FEFCA0BEBB.html?lang=en-GB
+1.	Familiarise yourself with the module’s reading list at https://rl.talis.com/3/lincoln/lists/44FDC6E8-9E46-D2CB-E393-AA617B897C48.html
 
-2.	Read chapter 2 of _Mahtani et al, “Effective Robotics Programming with ROS”_ (available on blackboard)
+2.	Read chapter 2 of _Mahtani et al, “Effective Robotics Programming with ROS”_ (available on blackboard) _Please note that the book talks about ROS kinetic, while we use a slightly newer version: melodic._
 
 # TASK 2 – ROS TUTORIALS
 Complete the “Beginner Level” tutorials 1-7 at http://wiki.ros.org/ROS/Tutorials. If you have previous ROS experience, you may skip over the bits you already know, but be prepared to answer questions by the delivery team on the different concepts.
