@@ -11,13 +11,13 @@ You may find a machine that hasn't got all the required packages installed. Simp
     
 _You should always execute Step 1. at the beginning of any workshop session to ensure you have the latest release of any software (We will keep updating throughout the module)_
 
-# TASK 1 – READING EXERCISE (HOMEWORK)
+# TASK 1 – READING EXERCISE (this may be something to do _outside_ the timetabled workshop)
 
 1.	Familiarise yourself with the module’s reading list at https://rl.talis.com/3/lincoln/lists/44FDC6E8-9E46-D2CB-E393-AA617B897C48.html
 
 2.	Read chapter 2 of _Mahtani et al, “Effective Robotics Programming with ROS”_ (available on blackboard) _Please note that the book talks about ROS kinetic, while we use a slightly newer version: melodic._
 
-# TASK 2 – ROS TUTORIALS
+# TASK 2 – ROS TUTORIALS (this may be something to do _outside_ the timetabled workshop)
 Complete the “Beginner Level” tutorials 1-7 at http://wiki.ros.org/ROS/Tutorials. If you have previous ROS experience, you may skip over the bits you already know, but be prepared to answer questions by the delivery team on the different concepts.
 
 # TASK 3 – PROPRIOCEPTIVE SENSING
@@ -32,10 +32,9 @@ This task will require you to research some way to accomplish it on your own, bu
 
 # TASK 4 - Launch the Thorvald Simulation
 
-Get to know your robot companion for this module: `roslaunch uol_cmp9767m_base thorvald-sim.launch`
+Get to know your robot companion for this module: `roslaunch bacchus_gazebo vineyard_demo.launch world_name:=vineyard_small`
 
 If this doesn't work, make sure you check TASK 0 again...
-
 
 # (Optional) TASK 5 - Install distribution on your own computer
 
