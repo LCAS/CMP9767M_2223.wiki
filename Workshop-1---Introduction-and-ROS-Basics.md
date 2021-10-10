@@ -34,7 +34,7 @@ This task will require you to research some way to accomplish it on your own, bu
 
 Get to know your robot companion for this module: `roslaunch bacchus_gazebo vineyard_demo.launch world_name:=vineyard_small`
 
-If this doesn't work, make sure you check TASK 0 again...
+If this doesn't work, make sure you check TASK 0 again... Or, just to be on the safe side, you may want to make sure that all simulator instances really have been terminated: `killall -9 gzserver`
 
 # (Optional) TASK 5 - Install distribution on your own computer
 
