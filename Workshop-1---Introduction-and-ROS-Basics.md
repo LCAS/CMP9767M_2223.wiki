@@ -1,6 +1,6 @@
 # TASK 0 - Module Workshop Preparation 
 
-1. First (Re-)Boot in Ubuntu 18.04 if your machine is running Windows (or nothing at all): wait for boot loader to appear, press `arrow down` once and then press `return`.
+1. First (Re-)Boot in Ubuntu 18.04 if your machine is running Windows (or nothing at all): reboot, quickly press F12, wait for boot loader to appear, select Ubuntu.
 2. Login as user `computing`
 
 ## Update and Install
