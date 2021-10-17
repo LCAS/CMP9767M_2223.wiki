@@ -32,11 +32,22 @@
 
 # Install the L-CAS Ubuntu Distribution for the Module on your own PC
 
-* Install Ubuntu alongside Windows: https://www.tecmint.com/install-ubuntu-16-04-alongside-with-windows-10-or-8-in-dual-boot/
+## Installation in Virtual Machine (like VMWare or Virtual Box) or natively (alongside other OS)
+
+* There are many pages explaining a dual boot solution, e.g. https://www.tecmint.com/install-ubuntu-16-04-alongside-with-windows-10-or-8-in-dual-boot/
+* You can also use a virtualisation like VMWare or VirtualBox
 * Make sure you install [Ubuntu 18.04LTS 64bit](http://releases.ubuntu.com/18.04/)!
 * Install the L-CAS Ubuntu distribution as explained here: https://github.com/LCAS/rosdistro/wiki#the-l-cas-build-farm 
   * To make your life as easy as possible, here is an automated way to install everything necessary: https://github.com/LCAS/rosdistro/wiki#batch-install
-* try `sudo apt-get install ros-melodic-desktop ros-melodic-uol-cmp9767m-base`, after you have installed the L-CAS distribution
+* run `sudo apt-get install ros-melodic-desktop ros-melodic-uol-cmp9767m-base`, after you have installed the L-CAS distribution to install all the required packages
+
+## Installation using Docker
+
+1. Install [Docker](https://docs.docker.com/get-docker/) for you operating system, also install [docker-compose](https://docs.docker.com/compose/install/) (The /Docker Desktop/ for Windows or OSX already contains `docker-compose`)
+  * Make sure you allocate enough resources (relevant only for /Docker Desktop/ on Windows or OSX, minimum RAM probably around 8Gb
+1. Download https://raw.githubusercontent.com/LCAS/bacchus_lcas/teaching/docker-compose.yaml and save it on your computer
+1. run the command `docker-compose up` in the directory of your `docker-compose.yaml` file.
+1. Open your browser at http://localhost:6080/ to access the desktop, and at http://localhost:6081/ to access the IDE directly in your browser
 
 # Thorvald Tips and Tricks
 
