@@ -44,10 +44,10 @@
 ## Installation using Docker
 
 1. Install [Docker](https://docs.docker.com/get-docker/) for you operating system, also install [docker-compose](https://docs.docker.com/compose/install/) (The /Docker Desktop/ for Windows or OSX already contains `docker-compose`)
- * Make sure you allocate enough resources (relevant only for /Docker Desktop/ on Windows or OSX, minimum RAM probably around 8Gb
+  * Make sure you allocate enough resources (relevant only for /Docker Desktop/ on Windows or OSX, minimum RAM probably around 8Gb
 1. Download https://raw.githubusercontent.com/LCAS/bacchus_lcas/teaching/docker-compose.yaml and save it on your computer
 1. Download https://raw.githubusercontent.com/LCAS/bacchus_lcas/teaching/Dockerfile and save it on your computer
- * Ensure both the above files are saved in the same directory
+  * Ensure both the above files are saved in the same directory
 1. run the command `docker-compose up` in the directory of your `docker-compose.yaml` file.
 1. Open your browser at http://localhost:6080/ to access the desktop, and at http://localhost:6081/ to access the IDE directly in your browser
 
