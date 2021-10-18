@@ -46,4 +46,6 @@ In addition, you should create a [ROS launch file](http://wiki.ros.org/roslaunch
 
 **Always Please make sure you keep this implementation safe (i.e. commit it to github)**
 
+# HOMEWORK
 
+For next week, watch https://www.youtube.com/watch?v=We6CQHhhOFo and work through https://industrial-training-master.readthedocs.io/en/melodic/_source/session5/OpenCV-in-Python.html
