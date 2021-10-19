@@ -17,20 +17,17 @@
 
 # Task 1: Sensors (fairly quick, no more than 15 minutes on this!)
 
-* Try the new simulation environment (You will know how to start it, right?)
-* start rviz with a provided config: 
-
-      rviz -d `rospack find uol_cmp9767m_base`/rviz/two_robots.rviz
-
-  (you may also then save your own config based on this one)
-* explore the different sensors in greater details. Find out what type of data they are and on which topics they publish.
+* Try the simulation environment (You will know how to start it, right?)
+* find Rviz
+  * explore the different sensors in greater details. Find out what type of data they are and on which topics they publish.
+  * find a way to visualise the `tf` tree (discuss with your student peers)
 * make the robot move again and watch the output of the different sensors. 
 * (optional) if you managed a robot last week to roam and avoid obstacles, why not try two this time?
 
 # Task 2: TF tree and sensing
 
 1. Display the *tf tree* of the Thorvald robot (`rosrun rqt_tf_tree rqt_tf_tree`), explain what a *frame* is (http://wiki.ros.org/tf might help, as might this [scientific paper](http://wiki.ros.org/Papers/TePRA2013_Foote?action=AttachFile&do=view&target=TePRA2013_Foote.pdf))
-1. find a way to display the position of the robot's Kinect camera (frame `thorvald_001/kinect2_rgb_optical_frame`) in global (`thorvald_001/odom`) coordinates
+1. find a way to display the position of the robot's side camera (which frame does it have?) in global (`thorvald_001/odom`) coordinates
     * you may either implement Python code, following the [TranformListener example](http://wiki.ros.org/tf/TfUsingPython#TransformListener) or the given [`tf_listener.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/tf_listener.py), or
     * figure out how to use a command-line tool: `rosrun tf tf_echo`
 1. Based on the given [`tf_listener.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/tf_listener.py) and on last week's [`mover.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/mover.py), devise your own Python code. Create a publisher that publishes `geometry_msgs/PoseStamped` messages at the position of the *closest* laser scan reading and display this pose in Rviz. Some useful pointers:
