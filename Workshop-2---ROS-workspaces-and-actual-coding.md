@@ -24,7 +24,6 @@ _How did we do this again??? Did you keep your notes from last time? You should 
 * find the topic to make the robot move, and make it move using `rostopic pub`!
 * using [RViz](http://wiki.ros.org/rviz) show the robot's
     * laser scan
-    * tf tree
     * image stream
     * odometry 
 
@@ -32,7 +31,7 @@ _How did we do this again??? Did you keep your notes from last time? You should 
 
 Here is what it should achieve:
 
-* run across the field at up to `2 m/s`
+* run across the field at up to `0.8 m/s`
 * turn around from any obstacles (the walls), so don't hit them, and keep going
 * _(Optional challenge):_ Record the distance travelled so far and publish on a topic `/mileage` (so, you may indeed want to convert the value to _miles_).
 
@@ -42,7 +41,7 @@ In addition, you should create a [ROS launch file](http://wiki.ros.org/roslaunch
 
 * look at [[useful resources#software-engineering--version-control-system-git]] if you don't know git workflows
 * *fork* https://github.com/LCAS/CMP9767M/ into your own github account (or if you don't use GitHub, clone it and push to your own git-based repository)
-* add your own package(s) to the repository and keep track of *all* developments there
+* add your own package(s) to the repository and keep track of *all* developments there. Only add your implementation to your source code repository (what is under `src/` in your workspace)
 
 **Always Please make sure you keep this implementation safe (i.e. commit it to github)**
 
