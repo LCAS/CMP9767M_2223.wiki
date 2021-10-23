@@ -34,7 +34,7 @@
     * First, answer which frame the laser scans are in!
     * If you wonder how to get from `ranges` to coordinates, the community is never far away: https://answers.ros.org/question/304562/x-y-and-z-coordinates-in-laserscan/
     * (*optional*) For the fun of it, transform the `PoseStamped` from the robot that perceived it, into the `base_link` of the other robot and print on screen.
-1. *(also somewhat optional):* Roam the field and call the ROS service (`/spray`) any time you see something green on the floor. 
+
 
 # Sneak Peak (optional): Fun with OpenCV and ROS
 
@@ -42,7 +42,7 @@ THIS IS PURELY OPTIONAL. ONLY ENGAGE IF THE ABOVE ALL WORKS. IT'S TO GIVE YOU SO
 
 ## providing an image stream and view it
 
-* provide an image stream from live camera on topic `/cam/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=/dev/video0 camera_name:=cam visualize:=true`
+* provide an image stream from a live camera on topic `/cam/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=/dev/video0 camera_name:=cam visualize:=true`
 * provide an image stream from a video file on topic `/cam/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=video.mp4 camera_name:=cam visualize:=true`
 * relay a topic (useful to feed link up two pipelines), e.g. `rosrun topic_tools relay /thorvald_001/kinect2_camera/hd/image_color_rect /cam/image_raw`
 * view image streams: `rqt_image_view`
