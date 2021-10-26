@@ -51,7 +51,7 @@ THIS IS PURELY OPTIONAL. ONLY ENGAGE IF THE ABOVE ALL WORKS. IT'S TO GIVE YOU SO
 ## Some coding practice in Python using `cv_bridge`
 
 1. create a catkin package `my_opencv_test`, which should depend on `cv_bridge` and `rospy` (remember how to do that?)
-1. be inspired by the implementation of [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/kinetic/cmp3103m-code-fragments/scripts/opencv_bridge.py) and code some small piece of python code that subscribes to the simulated kinetic of your Thorvald robot, and e.g. masks our any green stuff in the image
+1. be inspired by the implementation of [`opencv_test.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/opencv_test.py) and code some small piece of python code that subscribes to the simulated cameras of your Thorvald robot, and e.g. masks out any green stuff in the image
 1. (optional) also publish the result from the above operation
 
 ## Using more advanced CV
