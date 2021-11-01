@@ -34,24 +34,16 @@ Now you can run the simulation with different worlds to later try your coursewor
 ## Streaming and viewing images
 
 * launch the simulator as before
-* view image streams: `rqt_image_view` (e.g. visualise the camera's image from topic `/thorvald_001/kinect2_camera/hd/image_color_rect`)
+* view image streams: `rqt_image_view` (e.g. visualise the camera's image from topic `/thorvald_001/kinect2_left_camera/hd/image_color_rect`)
 * measure the frequency of an image topic: `rostopic hz <topic_name>`
 
 ## Coding practice in Python using `cv_bridge`
 
 * create a catkin package `my_opencv_test`, which should depend on `cv_bridge` and `rospy` (remember how to do that?)
-* be inspired by the implementation of [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/kinetic/cmp3103m-code-fragments/scripts/opencv_bridge.py) and code some small piece of python code that subscribes to the simulated Kinect camera of your Thorvald robot, and e.g. masks out any green stuff in the image. For masking out, the OpenCV function [`inRange`](https://docs.opencv.org/3.4/da/d97/tutorial_threshold_inRange.html) can be quite handy as also used in [this code](https://github.com/LCAS/teaching/blob/42132582719f52c6e941b2d7eb372715a530f856/cmp3103m-code-fragments/scripts/color_contours.py#L33-L35)
-* (optional) also publish and visualise the result from the above operation
-* (optional) have the robot roaming (see the provided [`mover.py`](https://github.com/LCAS/CMP9767M/blob/4d673e60f6cc7a95aa0361c1faf268d95579e195/uol_cmp9767m_tutorial/scripts/mover.py#L31-L39) example to create a roaming robot, if you don't have your own implementation yet) and call the service `/spray` when it sees something green.
+* be inspired by last week's implementation of [`opencv_test.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/opencv_test.py) and code some small piece of python code that subscribes to the simulated Kinect camera of your Thorvald robot, and e.g. masks out any green stuff in the image. For masking out, the OpenCV function [`inRange`](https://docs.opencv.org/3.4/da/d97/tutorial_threshold_inRange.html) can be quite handy as also used in [this code](https://github.com/LCAS/teaching/blob/42132582719f52c6e941b2d7eb372715a530f856/cmp3103m-code-fragments/scripts/color_contours.py#L33-L35)
+* (optional:) Try to also publish and visualise the result from the above operation (e.g. publish your own ROS image from your OpenCV image, and display it in something like `rqt_image_view`)
 
-# Task 3: More advanced CV
-## providing an image stream and view it
-
-* provide an image stream from live camera on topic `/camera/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=/dev/video0 camera_name:=camera visualize:=true`
-* provide an image stream from a video file on topic `/camera/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=video.mp4 camera_name:=camera visualize:=true`
-* relay a topic (useful to feed link up two pipelines), e.g. `rosrun topic_tools relay /thorvald_001/kinect2_camera/hd/image_color_rect /camera/image_raw`
-* view image streams: `rqt_image_view` or in rviz
-* measure the frequency of an image topic: `rostopic hz`
+# (_OPTIONAL_) Task 3: More fun with Computer Vision
 
 ## Some OpenCV nodes readily available (it's about not reinventing the wheel, right?)
 
@@ -86,27 +78,6 @@ First, read about [YOLO](https://pjreddie.com/darknet/yolo/), and even the origi
     ```
 * source your workspace and run as `roslaunch darknet_ros darknet_ros.launch`
 
-# Task 4: Image Geometry
-
-First, make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder.
-
-## Camera to image projection
-Run `uol_cmp9767m_tutorial image_projection_1.py` node which projects a 3D point from the camera to image coordinates. What camera coordinates (x,y) correspond to the image borders of the Kinect sensor, assuming only points on the ground plane (z=0.5)?
-
-## World to image projection
-Run `uol_cmp9767m_tutorial image_projection_2.py` node. Note the coordinates of the ground point specified in the robot frame (`base_link`) transformed into the camera frame (`kinect2_rgb_optical_frame`). Change the node such that the transform expresses the central ground point in the camera coordinates (0,0,0.5) in the robot frame. Compare the results.
-
-## Image to world projection
-Change the orientation of the Kinect camera such it faces forward pointing at the ground at 45-degree angle (see `urdf/sensors.xarco` file and `kinect2_cam_or`, `kinect2_cam_op` and `kinect2_cam_oy` properties). Re-project the central pixel of the camera into a 3d ray and then calculate the distance from the centre of the sensor to the ground (see for example [ray vs plane intersection tutorial](https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-plane-and-ray-disk-intersection)). Calculate the coordinates of the ground point in the camera coordinates and then transform the point into the robot frame.
-
-# Task 5: 3D Vision with PCL
-Explore pcl_ros functionality by running the following examples:
- * Publish a static transform between the base_link and pcd_link at 10 Hz (e.g. `tf static_transform_publisher 0 0 0 0 0 0 base_link pcd_link 10`).
- * Setup a `pcd_to_pointcloud` node to generate a point cloud based on the provided pcd file (`uol_cmp9767m_tutorial/models/ism_train_wolf.pcd`) in the `pcd_link` frame with 1Hz frequency
-Visualise the point cloud in rviz. The wolf is quite large so you will need to adjust the point size and zoom out a lot.
- * Inspect and run the `uol_cmp9767m_tutorial passthrough.launch` nodelet which should filter out the wolf’s legs (it only lets z values above 30 m). Now modify the filter such it removes the wolf’s tail but does not affect the rest of its body.
- * Using the passthrough launch file as a template, setup and run the `StatisticalOutlierRemoval` filter. What value of the `mean_k` parameter starts to affect visually the resulting point cloud?
- * Using the passthrough launch file as a template, setup and run the `Voxelgrid` filter. What is the critical value of the `leaf_size` parameter which still makes the animal recognisable?
 
 
        
