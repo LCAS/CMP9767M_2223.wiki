@@ -29,6 +29,8 @@ Make sure you have worked through the main workshops to date, in particular make
 
 Now you can run the simulation with different worlds to later try your coursework in them.
 
+_Optional:_ You can also use an RQT plugin called [`rqt_launchtree`](http://wiki.ros.org/rqt_launchtree) and use the Graphical User Interface (GUI) to introspect your launch file configurations (i.e. step 3 from the above)
+
 # Task 2: OpenCV and ROS
 
 ## Streaming and viewing images
