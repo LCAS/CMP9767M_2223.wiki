@@ -19,7 +19,7 @@
 ### Week 4
 * [[Workshop 4 - Robot Vision]] and Introspection of a larger-scale ROS system
 ### Week 5 (enhancement week)
-Use this week to catch up on your workshop task and decide on the general topic of your assignment.
+Use this week to catch up on your workshop task and maybe start thinking about your assignment.
 Make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs and Sensors]] if you haven't completed them. 
 ### Week 6
 * [[Workshop 4 - Robot Vision]] continuation in [[Workshop 5 - Geometry and 3D]], focus on geometry and 3D
