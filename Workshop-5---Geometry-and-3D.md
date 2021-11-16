@@ -1,6 +1,6 @@
 # Task 1: Image Geometry
 
-First, make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder. If you have your workspace set up already in the previous workshops, please pull the recent update from the repository as some of the workshop files have been updated recently.
+First, make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder. If you have your workspace set up already in the previous workshops, please pull the recent update from the repository as some of the workshop files have been updated recently. Run the vineyard simulator as in the previous sessions.
 
 ## Camera to image projection
 Run `uol_cmp9767m_tutorial image_projection_1.py` node which projects a 3D point from the (front) camera to image coordinates. What camera coordinates (x,y) correspond to the image borders of the Kinect sensor, assuming we are operating on the plane 1 m ahead of the camera (z=1.0)?
