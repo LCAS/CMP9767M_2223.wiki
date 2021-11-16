@@ -3,10 +3,10 @@
 First, make sure that you have a working copy (fork and clone into your catkin workspace) of the course's repository as described [here](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-5-code-on-github-or-where-you-want). The tutorial code is included in the `uol_cmp9767m_tutorial` folder. If you have your workspace set up already in the previous workshops, please pull the recent update from the repository as some of the workshop files have been updated recently. Run the vineyard simulator as in the previous sessions.
 
 ## Camera to image projection
-Run `uol_cmp9767m_tutorial image_projection_1.py` node which projects a 3D point from the (front) camera to image coordinates. What camera coordinates (x,y) correspond to the image borders of the Kinect sensor, assuming we are operating on the plane 1 m ahead of the camera (z=1.0)?
+Run `uol_cmp9767m_tutorial image_projection_1.py` node which projects a 3D point from the (front) camera to image coordinates. Inspect the code and experiment with different values. What camera coordinates (x,y) correspond to the image borders of the Kinect sensor, assuming we are operating on the plane 1 m ahead of the camera (z=1.0)?
 
 ## World to image projection
-Run `uol_cmp9767m_tutorial image_projection_2.py` node. Note the coordinates of the ground point 5 m in front of the camera specified in the robot frame (`base_link`) transformed into the camera frame (`kinect2_front_rgb_optical_frame`). Now find the distance in front of the camera which will mark exactly the horizon line.
+Run `uol_cmp9767m_tutorial image_projection_2.py` node. The node visualizes on the image the coordinates of the ground point 5 m in front of the camera specified in the robot frame (`base_link`) transformed into the camera frame (`kinect2_front_rgb_optical_frame`). Now find the distance in front of the camera which will mark exactly the horizon line.
 
 Now place a unit sphere in front of the robot in Gazebo at an arbitrary position and note its pose in world/map coordinates. Now change your node so that the transform is calculated between the map and the camera coordinates. Then, hand-code the 3D point of the sphere in map coordinates and inspect the results. Is the blue dot representing the sphere's centre point?
 
