@@ -25,4 +25,7 @@ Inspect the config file `config/odom_imu_ekf.yaml` and check the filter paramete
 # Task 2 - Adaptive Monte Carlo Localization (AMCL)
 Run our simulation environment but this time without the fake (perfect) localisation: `roslaunch bacchus_gazebo vineyard_demo.launch fake_localisation:=false`. Do not forget to start the simulation! After that, run the `uol_cmp9767m_tutorial amcl.launch` node. In `rviz` add the following visualisation: `particecloud`.
 
-Now, teleoperate the robot using keyboard (e.g. `rosrun key_teleop key_teleop.py key_vel:=/thorvald_001/teleop_joy/cmd_vel`) and note the behaviour of the amcl particles together with localisation quality. If your robot gets lost, you can call `rosservice call /global_localization` to re-initialise all particles uniformly over the map. Change the critical parameters of the amcl node (number of particles, initial distribution, resample interval) and observe the difference in the results.
+Now, teleoperate the robot using keyboard (e.g. `rosrun key_teleop key_teleop.py key_vel:=/thorvald_001/teleop_joy/cmd_vel`) and note the behaviour of the amcl particles together with localisation quality. If your robot gets lost, you can call `rosservice call /global_localization` to re-initialise all particles uniformly over the map. 
+
+The quality of AMCL estimation heavily depends on the initial pose estimate - try out different "guesses" which should be close, medium and far from the actual location and see how these affect the quality of estimation and its convergence. Try also different confidence values by setting the initial covariance matrix. Try out other critical parameters of the amcl node (number of particles (min, max), resample interval) and observe the difference in the results. 
+
