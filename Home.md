@@ -29,7 +29,7 @@ Make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs
 ### Week 8
 * [[Workshop 7 - Navigation]]
 ### Week 9
-* [[Workshop 9 - Topological Navigation]]
+* [[Workshop 8 - Topological Navigation]]
 * Assignment: progress milestone, show us what you've got!
 ### Week 10 (enhancement week)
 ### Week 11
