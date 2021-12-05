@@ -25,7 +25,9 @@ In this task, we will run the topological navigation demonstrated in the lecture
     - open the topological map visualisation config for RVIZ in `uol_cmp9767m_tutorial/config/topo_nav.rviz`.
     - click the green arrows at the nodes seen in RVIZ to send `topological_navigation` goals to the robot.
 
-Navigate between different nodes and note the robot's behaviour on edges with a different directionality.
+Navigate between different nodes and note the robot's behaviour on edges with a different directionality. 
+
+Note: you can also use your own `move_base` setup from the previous workshop. Topological navigation is currently configured to run with the DWA planner, so remember to switch your `base_local_planner` to `dwa_local_planner/DWAPlannerROS` in the `uol_cmp9767m_tutorial/config/planners.yaml`.
 
 # Task 2 - Map Modifications
 
