@@ -60,3 +60,4 @@
 1. run `roslaunch topological_rviz_tools strands_rviz_topmap.launch standalone:=false launch_db:=false topmap:=test`
 1. run `rviz -d $(rospack find topological_rviz_tools)/conf/topological_rviz_tools.rviz` (or a special rviz config)
 
+Documentation for using this tools is here: https://github.com/LCAS/topological_navigation/blob/master/topological_rviz_tools/README.md
