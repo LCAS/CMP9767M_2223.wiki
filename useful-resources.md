@@ -53,3 +53,10 @@
 # Thorvald Tips and Tricks
 
 * simple keyboard teleop with Thorvald simulation: `rosrun key_teleop key_teleop.py key_vel:=/thorvald_001/teleop_joy/cmd_vel` (you may have to install it first: `sudo apt-get install ros-melodic-key-teleop`)
+
+# Topological Tools
+
+1. install `apt-get install ros-melodic-topological-rviz-tools`
+1. run `roslaunch topological_rviz_tools strands_rviz_topmap.launch standalone:=false launch_db:=false topmap:=test`
+1. run `rviz -d $(rospack find topological_rviz_tools)/conf/topological_rviz_tools.rviz` (or a special rviz config)
+
