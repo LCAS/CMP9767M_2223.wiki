@@ -34,7 +34,7 @@ Note: you can also use your own `move_base` setup from the previous workshop. To
 
 # Task 2 - Map Modifications
 
-We have already seen some service calls in the lecture about creating a new topological map directly into MongoDB, rather than loading a map file. In this task, we will use the same service calls to modify the existing topological map we used in Task 1.
+We have already seen some service calls in the lecture about creating a new topological map directly into MongoDB, rather than loading a map file. In this task, we will use the same service calls to modify the existing topological map we used in Task 1. Please note that to see any new changes made to the map in RVIZ, you have to restart the topo_nav node.
 
 1. In a terminal, add a node to the map
 ```
