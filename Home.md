@@ -33,7 +33,7 @@ Make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs
 * Assignment: progress milestone, show us what you've got!
 ### Week 10 (enhancement week)
 ### Week 11
-* [[Workshop 8 - Mapping]]
+* [[Workshop 9 - Mapping]]
 ### Week 12
 * [[Workshop 12 Manipulation (MoveIt)]]
 ### Week 13
