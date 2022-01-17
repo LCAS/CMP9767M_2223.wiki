@@ -35,7 +35,7 @@ Make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs
 ### Week 11
 * [[Workshop 9 - Mapping]]
 ### Week 12
-* [[Workshop 12 Manipulation (MoveIt)]]
+* [[Workshop 10 Manipulation (MoveIt)]]
 ### Week 13
 * [[Software Engineering Principles in Robotics]] (but mostly: finalise your assessment)
 
