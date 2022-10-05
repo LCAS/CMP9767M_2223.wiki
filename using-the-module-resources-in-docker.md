@@ -20,11 +20,11 @@ All resources and the module's development environment are deployed as docker co
 1. in the directory that contains the `docker-compose.yaml`, run `docker compose pull` which should pull the image from the registry (if it doesn't, check the log in step again above). As the image is several Gb big, this will take a little while (make a coffee/tea). Again, unless the image cache has been cleared, it will only take long when you do this the first time. You want to, however, run this every time to always ensure you've got the latest version of our image (updates will normally only download the changes)
 1. Now you are ready to start your container. Simply, in the directory that contains the `docker-compose.yaml` run 
     ```
-    docker compose up
+    docker-compose up
     ```
     and the magic should happen. 
 1. You can now access the virtual desktop with all required software installed in your browser by going to http://localhost:6080, and you can access a _code-server_ (open source version of MS Visual Studio Code) in the browser at http://localhost:6081
-1. at the end of the work, don't forget to stop the container again. Press `[ctrl-C]` to stop `docker compose`, and to be sure, run `docker compose down` afterwards to prevent your container using up unnecessary resources.
+1. at the end of the work, don't forget to stop the container again. Press `[ctrl-C]` to stop `docker compose`, and to be sure, run `docker-compose down` afterwards to prevent your container using up unnecessary resources.
 
 
 ## The Virtual Desktop
