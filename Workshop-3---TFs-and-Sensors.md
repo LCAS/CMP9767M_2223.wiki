@@ -40,14 +40,6 @@
 
 THIS IS PURELY OPTIONAL. ONLY ENGAGE IF THE ABOVE ALL WORKS. IT'S TO GIVE YOU SOMETHING TO EXPLORE FURTHER.
 
-## providing an image stream and view it
-
-* provide an image stream from a live camera on topic `/cam/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=/dev/video0 camera_name:=cam visualize:=true`
-* provide an image stream from a video file on topic `/cam/image_raw`: `roslaunch video_stream_opencv camera.launch video_stream_provider:=video.mp4 camera_name:=cam visualize:=true`
-* relay a topic (useful to feed link up two pipelines), e.g. `rosrun topic_tools relay /thorvald_001/kinect2_left_camera/hd/image_color_rect /cam/image_raw`
-* view image streams: `rqt_image_view`
-* measure the frequency of an image topic: `rostopic hz`
-
 ## Some coding practice in Python using `cv_bridge`
 
 1. create a catkin package `my_opencv_test`, which should depend on `cv_bridge` and `rospy` (remember how to do that?)
