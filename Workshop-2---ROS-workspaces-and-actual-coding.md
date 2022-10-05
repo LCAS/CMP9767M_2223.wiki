@@ -2,11 +2,7 @@ We shall develop our own first ROS package(s) in Python today.
 
 # Task 0: Always update!
 
-We continuously release updates to our robotic software (and to ROS), so update regularly!
-
-```
-sudo apt update && sudo apt upgrade
-```
+We continuously release updates to our robotic software (and to ROS), so update regularly! Simply check the instructions at [[using the module resources in docker#using-the-modules-docker-image]] and run the `docker-compose pull` command again, before you issue `docker-compose up` to start the software environment.
 
 # Task 1: Launch the Thorvald simulation
 
@@ -40,7 +36,7 @@ In addition, you should create a [ROS launch file](http://wiki.ros.org/roslaunch
 # Task 5: Code on GitHub (or where you want)
 
 * look at [[useful resources#software-engineering--version-control-system-git]] if you don't know git workflows
-* *fork* https://github.com/LCAS/CMP9767M/ into your own github account (or if you don't use GitHub, clone it and push to your own git-based repository)
+* decide on a name for your repository and create it to keep all your work in it.
 * add your own package(s) to the repository and keep track of *all* developments there. Only add your implementation to your source code repository (what is under `src/` in your workspace)
 
 **Always Please make sure you keep this implementation safe (i.e. commit it to github)**
