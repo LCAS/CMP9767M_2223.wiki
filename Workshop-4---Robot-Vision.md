@@ -4,14 +4,14 @@
 * Install today's packages: 
     ```
     sudo apt-get install \
-        ros-melodic-opencv-apps \
-        ros-melodic-rqt-image-view \
-        ros-melodic-image-geometry \
-        ros-melodic-uol-cmp9767m-base \
-        ros-melodic-uol-cmp9767m-tutorial \
-        ros-melodic-find-object-2d \
-        ros-melodic-video-stream-opencv \
-        ros-melodic-image-view
+        ros-noetic-opencv-apps \
+        ros-noetic-rqt-image-view \
+        ros-noetic-image-geometry \
+        ros-noetic-uol-cmp9767m-base \
+        ros-noetic-uol-cmp9767m-tutorial \
+        ros-noetic-find-object-2d \
+        ros-noetic-video-stream-opencv \
+        ros-noetic-image-view
 
     ```
 * make sure to close all terminals and open them fresh after the update
@@ -50,7 +50,7 @@ _Optional:_ You can also use an RQT plugin called [`rqt_launchtree`](http://wiki
 ## Some OpenCV nodes readily available (it's about not reinventing the wheel, right?)
 
 * Look at [http://wiki.ros.org/opencv_apps](http://wiki.ros.org/opencv_apps)
-* install with `sudo apt-get install ros-melodic-opencv-apps`
+* install with `sudo apt-get install ros-noetic-opencv-apps`
 * e.g. run any of the following:
 	* `rosrun opencv_apps simple_flow image:=/camera/image_raw`
 	* `rosrun opencv_apps find_contours image:=/camera/image_raw`
@@ -61,7 +61,7 @@ _Optional:_ You can also use an RQT plugin called [`rqt_launchtree`](http://wiki
 ### Local feature-based
 * read [http://introlab.github.io/find-object/](http://introlab.github.io/find-object/) and [http://wiki.ros.org/find_object_2d](http://wiki.ros.org/find_object_2d)
 * read about the feature detectors and descriptors used in the [OpenCV Documentation](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html)
-* install with `sudo apt-get install ros-melodic-find-object-2d`
+* install with `sudo apt-get install ros-noetic-find-object-2d`
 * run as `rosrun find_object_2d find_object_2d image:=/camera/image_raw`
 * train different objects and try different features
 * _optional_: download the bag file from [https://lcas.lincoln.ac.uk/nextcloud/index.php/s/QQ3fTkYdoD4biaz](https://lcas.lincoln.ac.uk/nextcloud/index.php/s/QQ3fTkYdoD4biaz) and use it as an image source

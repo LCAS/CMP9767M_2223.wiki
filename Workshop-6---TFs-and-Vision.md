@@ -4,13 +4,13 @@
 * Install today's packages: 
     ```
     sudo apt-get install \
-        ros-melodic-opencv-apps \
-        ros-melodic-rqt-image-view \
-        ros-melodic-uol-cmp9767m-base \
-        ros-melodic-find-object-2d \
-        ros-melodic-video-stream-opencv \
-        ros-melodic-topic-tools \
-        ros-melodic-rqt-tf-tree
+        ros-noetic-opencv-apps \
+        ros-noetic-rqt-image-view \
+        ros-noetic-uol-cmp9767m-base \
+        ros-noetic-find-object-2d \
+        ros-noetic-video-stream-opencv \
+        ros-noetic-topic-tools \
+        ros-noetic-rqt-tf-tree
     ```
 * make sure to close all terminals and open them fresh after the update
 
@@ -34,7 +34,7 @@
 ## Some coding practice in Python using `cv_bridge`
 
 1. create a catkin package `my_opencv_test`, which should depend on `cv_bridge` and `rospy` (remember how to do that?)
-1. be inspired by the implementation of [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/melodic/cmp3641m-code-fragments/scripts/opencv_bridge.py) and code some small piece of python code that subscribes to the simulated melodic of your Thorvald robot, and e.g. masks our any green stuff in the image
+1. be inspired by the implementation of [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/noetic/cmp3641m-code-fragments/scripts/opencv_bridge.py) and code some small piece of python code that subscribes to the simulated noetic of your Thorvald robot, and e.g. masks our any green stuff in the image
 1. (optional) also publish the result from the above operation
 
 # Task 3: Using more advanced CV
@@ -42,7 +42,7 @@
 ## Some OpenCV nodes readily available (it's about not reinventing the wheel, right?)
 
 * Look at http://wiki.ros.org/opencv_apps
-* install with `sudo apt-get install ros-melodic-opencv-apps`
+* install with `sudo apt-get install ros-noetic-opencv-apps`
 * e.g. run any of the following:
 	* `rosrun opencv_apps simple_flow image:=/cam/image_raw`
 	* `rosrun opencv_apps find_contours image:=/cam/image_raw`
@@ -52,7 +52,7 @@
 
 * read http://introlab.github.io/find-object/ and http://wiki.ros.org/find_object_2d
 * read about the feature detectors and descriptors used in the [OpenCV Documentation](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html)
-* install with `sudo apt-get install ros-melodic-find-object-2d`
+* install with `sudo apt-get install ros-noetic-find-object-2d`
 * run as `rosrun find_object_2d find_object_2d image:=/cam/image_raw`
 * train objects and try different features
 

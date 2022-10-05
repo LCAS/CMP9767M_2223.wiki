@@ -4,13 +4,13 @@
 * Install today's packages: 
     ```
     sudo apt-get install \
-        ros-melodic-opencv-apps \
-        ros-melodic-rqt-image-view \
-        ros-melodic-uol-cmp9767m-base \
-        ros-melodic-find-object-2d \
-        ros-melodic-video-stream-opencv \
-        ros-melodic-topic-tools \
-        ros-melodic-rqt-tf-tree
+        ros-noetic-opencv-apps \
+        ros-noetic-rqt-image-view \
+        ros-noetic-uol-cmp9767m-base \
+        ros-noetic-find-object-2d \
+        ros-noetic-video-stream-opencv \
+        ros-noetic-topic-tools \
+        ros-noetic-rqt-tf-tree
     ```
 * make sure to close all terminals and open them fresh after the update
 * __ALSO, THIS WEEK IS A GOOD TIME TO CATCH UP WITH PREVIOUS WEEKS IF YOU STILL HAVE TO!__
@@ -59,7 +59,7 @@ THIS IS PURELY OPTIONAL. ONLY ENGAGE IF THE ABOVE ALL WORKS. IT'S TO GIVE YOU SO
 ## Some OpenCV nodes readily available (it's about not reinventing the wheel, right?)
 
 * Look at http://wiki.ros.org/opencv_apps
-* install with `sudo apt-get install ros-melodic-opencv-apps`
+* install with `sudo apt-get install ros-noetic-opencv-apps`
 * e.g. run any of the following:
 	* `rosrun opencv_apps simple_flow image:=/cam/image_raw`
 	* `rosrun opencv_apps find_contours image:=/cam/image_raw`
@@ -69,7 +69,7 @@ THIS IS PURELY OPTIONAL. ONLY ENGAGE IF THE ABOVE ALL WORKS. IT'S TO GIVE YOU SO
 
 * read http://introlab.github.io/find-object/ and http://wiki.ros.org/find_object_2d
 * read about the feature detectors and descriptors used in the [OpenCV Documentation](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html)
-* install with `sudo apt-get install ros-melodic-find-object-2d`
+* install with `sudo apt-get install ros-noetic-find-object-2d`
 * run as `rosrun find_object_2d find_object_2d image:=/cam/image_raw`
 * train objects and try different features
 

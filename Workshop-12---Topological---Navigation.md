@@ -1,9 +1,9 @@
 # Before you Start
   1. You need the original `gazebo8-*` packages to work through the tasks here. Follow the [post-installation notes](https://github.com/LCAS/CMP9767M/wiki/Workshop-11---Manipulation#post-installation-notes) of Workshop 11 to reinstall them.
   2. Pull the latest changes from `https://github.com/LCAS/cmp9767m` to your catkin workspace.
-  3. There would be a conflict as you will have a binary of `uol_cmp9767m_base` installed in `/opt/ros/melodic` and another one existing in your catkin workspace. As the necessary gazebo8 dependencies are installed now, you can safely remove the binary installation of `uol_cmp9767m_base`.
+  3. There would be a conflict as you will have a binary of `uol_cmp9767m_base` installed in `/opt/ros/noetic` and another one existing in your catkin workspace. As the necessary gazebo8 dependencies are installed now, you can safely remove the binary installation of `uol_cmp9767m_base`.
 ```
-sudo apt-get remove ros-melodic-uol-cmp9767m-base
+sudo apt-get remove ros-noetic-uol-cmp9767m-base
 ```
   4. Go to the root directory of your catkin workspace and do a `catkin_make`. Install new missing dependencies.
 
