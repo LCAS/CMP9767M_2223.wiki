@@ -2,7 +2,9 @@ We shall develop our own first ROS package(s) in Python today.
 
 # Task 0: Always update!
 
-We continuously release updates to our robotic software (and to ROS), so update regularly! Simply check the instructions at [[using the module resources in docker#using-the-modules-docker-image]] and run the `docker-compose pull` command again, before you issue `docker-compose up` to start the software environment.
+We continuously release updates to our robotic software (and to ROS), so update regularly! Simply check the instructions at [[using the module resources in docker#using-the-modules-docker-image]] and run the `docker-compose pull` command again at the beginning of your session, before you issue `docker-compose up` to start the software environment. 
+
+__This week only, please issue the command `docker volume rm bacchus_lcas_bacchus_home` before you do `docker-compose up`, which will reset your user home directory in the container, to make sure we start off from a clean sheet.__
 
 # Task 1: Launch the Thorvald simulation
 
