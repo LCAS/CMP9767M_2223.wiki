@@ -10,6 +10,8 @@ __This week only, please issue the command `docker volume rm bacchus_lcas_bacchu
 
 _How did we do this again??? Did you keep your notes from last time? You should put your code on github or the likes. And maybe add a `README.md` file that you keep adding to with all those needed commands?_
 
+Check out [[Launching the Simulation]] to see the different options to launch the simulation. You may even look at the [XML launch file](https://github.com/LCAS/bacchus_lcas/blob/teaching_noetic/bacchus_gazebo/launch/vineyard_demo.launch) which details all the options and arguments, and the nodes we are starting automatically here. You may want to read http://wiki.ros.org/roslaunch/XML to understand these files, but it's not mission critical for this module.
+
 # Task 2: Tutorial to create a ROS package 
 
 * Basically, follow http://wiki.ros.org/ROS/Tutorials/CreatingPackage 
