@@ -15,7 +15,20 @@
  
       roslaunch bacchus_gazebo vineyard_demo.launch world_name:=<WORLD>
 
-  with `<WORLD>` being one of `vineyard_small`, `vineyard_stage0`, `vineyard_stage1`, `vineyard_stage2`, `vineyard_stage3`, `vineyard_stage4`, or `vineyard_stage0_heightmap`.
-
+  with `<WORLD>` being one of the following:
+    * `vineyard_small`
+    * `vineyard_small_s0_coarse`
+    * `vineyard_small_s1_coarse`
+    * `vineyard_small_s2_coarse`
+    * `vineyard_small_s3_coarse`
+    * `vineyard_small_s4_coarse`
+    * `vineyard_stage0`
+    * `vineyard_stage0_heightmap`
+    * `vineyard_stage0_small`
+    * `vineyard_stage1`
+    * `vineyard_stage2`
+    * `vineyard_stage3`
+    * `vineyard_stage4`
+    * `vineyard_stage4_small`
 * If you intend to run a real localisation system (e.g. amcl) based on maps then set `fake_localisation:=false`. 
 
