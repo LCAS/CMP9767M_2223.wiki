@@ -49,4 +49,4 @@ In addition, you should create a [ROS launch file](http://wiki.ros.org/roslaunch
 
 # HOMEWORK
 
-For next week, watch https://www.youtube.com/watch?v=We6CQHhhOFo and work through https://industrial-training-master.readthedocs.io/en/noetic/_source/session5/OpenCV-in-Python.html
+For next week, watch https://www.youtube.com/watch?v=We6CQHhhOFo and work through https://industrial-training-master.readthedocs.io/en/melodic/_source/session5/OpenCV-in-Python.html
