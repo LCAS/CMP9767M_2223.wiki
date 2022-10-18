@@ -1,18 +1,6 @@
 # Task 0: Update system
 
-* Update: `sudo apt-get update && sudo apt-get upgrade`
-* Install today's packages: 
-    ```
-    sudo apt-get install \
-        ros-noetic-opencv-apps \
-        ros-noetic-rqt-image-view \
-        ros-noetic-uol-cmp9767m-base \
-        ros-noetic-find-object-2d \
-        ros-noetic-video-stream-opencv \
-        ros-noetic-topic-tools \
-        ros-noetic-rqt-tf-tree
-    ```
-* make sure to close all terminals and open them fresh after the update
+* no update should be necessary, but check back on [last week's instructions](https://github.com/LCAS/CMP9767M/wiki/Workshop-2---ROS-workspaces-and-actual-coding#task-0-always-update) to ensure you have the working system: 
 * __ALSO, THIS WEEK IS A GOOD TIME TO CATCH UP WITH PREVIOUS WEEKS IF YOU STILL HAVE TO!__
 
 # Task 1: Sensors (fairly quick, no more than 15 minutes on this!)
@@ -22,7 +10,6 @@
   * explore the different sensors in greater details. Find out what type of data they are and on which topics they publish.
   * find a way to visualise the `tf` tree (discuss with your student peers)
 * make the robot move again and watch the output of the different sensors. 
-* (optional) if you managed a robot last week to roam and avoid obstacles, why not try two this time?
 
 # Task 2: TF tree and sensing
 
