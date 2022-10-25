@@ -18,13 +18,13 @@
 ### Week 3
 * [[Workshop 3 - TFs and Sensors]]
 ### Week 4
-* [[Workshop 4 - Robot Vision]] and Introspection of a larger-scale ROS system
-### Week 5 (enhancement week)
+* Field trip to Riseholme
+### Week 5
+* [[Workshop 4 - Robot Vision]] continuation in [[Workshop 5 - Geometry and 3D]], focus on geometry and 3D
+* Assignment: check out the released simulations in [[Launching the Simulation]], and compare it to the assignment brief on Blackboard. 
+### Week 6  (enhancement week)
 Use this week to catch up on your workshop task and maybe start thinking about your assignment.
 Make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs and Sensors]] if you haven't completed them. 
-### Week 6
-* [[Workshop 4 - Robot Vision]] continuation in [[Workshop 5 - Geometry and 3D]], focus on geometry and 3D
-* Assignment: check out the newly released simulations in [[Launching the Simulation]], and compare it to the assignment brief on Blackboard. Discuss what specific focus you want your system to have (perception, navigation, coordination) and explore the simulation options.
 ### Week 7
 * [[Workshop 6 - Localisation]]
 ### Week 8
