@@ -17,7 +17,7 @@ Now implement a node that will perform simple colour thresholding of the sphere 
 
 There are some technical aspects in this task that are not necessarily trivial. therefore, if you struggle with this task, run and have a look at the newly created solution file `uol_cmp9767m_tutorial image_projection_3.py`.
 
-# Task 2: 3D Vision with PCL
+# Task 2: 3D Vision with PCL (optional)
 Explore pcl_ros functionality by running the following examples:
  * Publish a static transform between the base_link and pcd_link at 10 Hz (e.g. `tf static_transform_publisher 0 0 0 0 0 0 base_link pcd_link 10`).
  * Setup a `pcd_to_pointcloud` node to generate a point cloud based on the provided pcd file (`uol_cmp9767m_tutorial/models/ism_train_wolf.pcd`) in the `pcd_link` frame with 1Hz frequency
