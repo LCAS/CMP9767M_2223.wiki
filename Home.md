@@ -20,7 +20,7 @@
 ### Week 4
 * Field trip to Riseholme
 ### Week 5
-* [[Workshop 4 - Robot Vision]] continuation in [[Workshop 5 - Geometry and 3D]], focus on geometry and 3D
+* [[Workshop 4 - Robot Vision]] and continuation focused on image geometry [[Workshop 5 - Image Geometry]]
 * Assignment: check out the released simulations in [[Launching the Simulation]], and compare it to the assignment brief on Blackboard. 
 ### Week 6  (enhancement week)
 Use this week to catch up on your workshop task and maybe start thinking about your assignment.
