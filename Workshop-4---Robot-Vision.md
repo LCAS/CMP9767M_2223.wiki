@@ -1,35 +1,14 @@
 # Preparations
 
-* Update: `sudo apt-get update && sudo apt-get upgrade`
-* Install today's packages: 
-    ```
-    sudo apt-get install \
-        ros-noetic-opencv-apps \
-        ros-noetic-rqt-image-view \
-        ros-noetic-image-geometry \
-        ros-noetic-uol-cmp9767m-base \
-        ros-noetic-uol-cmp9767m-tutorial \
-        ros-noetic-find-object-2d \
-        ros-noetic-video-stream-opencv \
-        ros-noetic-image-view
-
-    ```
-* make sure to close all terminals and open them fresh after the update
+Check back to week 1 if you need an update on your working environment.
 
 # Task 0: Catch-up
 
-Make sure you have worked through the main workshops to date, in particular make sure you managed to make the robot move around (you _must_ understand what [`mover.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/mover.py) does. If you are unsure, talk to the demonstrators and the module delivery team.
+Make sure you have worked through the main workshops to date, in particular make sure you managed to make the robot move around (you _must_ understand what [`mover.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/mover.py) does). If you are unsure, talk to the module delivery team.
 
-# Task 1: Familiarise yourself with the launch file and the different simulation worlds
+# Task 1: Familiarise yourself with the various simulation environments
 
-1. Consult the roslaunch website (and maybe the tutorial linked from there) to better understand roslaunch files (note: they are used to define the _orchestration_ of a bigger ROS system): http://wiki.ros.org/roslaunch
-1. open https://github.com/LCAS/bacchus_lcas/blob/teaching/bacchus_gazebo/launch/vineyard_demo.launch and https://github.com/LCAS/bacchus_lcas/blob/teaching/bacchus_gazebo/launch/thorvald.launch and find out when and where `thorvald.launch` is included from `vineyard_demo.launch`
-1. run `roslaunch --nodes bacchus_gazebo vineyard_demo.launch` and `roslaunch --files bacchus_gazebo vineyard_demo.launch`. What is shown on your screen?
-1. run `roslaunch --ros-args bacchus_gazebo vineyard_demo.launch`, look at the argument `world_name` which you can use to tell the roslaunch command to start with a different simulation world. You can see all the worlds that exist by running `rosls bacchus_gazebo/worlds/`. Then you can set the `world_name` argument, e.g. to something like `vineyard_small_s4_coarse` (note that the `.world` should be omitted), i.e. `roslaunch bacchus_gazebo vineyard_demo.launch world_name:=vineyard_small_s4_coarse` (note the `:=`)
-
-Now you can run the simulation with different worlds to later try your coursework in them.
-
-_Optional:_ You can also use an RQT plugin called [`rqt_launchtree`](http://wiki.ros.org/rqt_launchtree) and use the Graphical User Interface (GUI) to introspect your launch file configurations (i.e. step 3 from the above)
+Read [[Launching the Simulation]] and try out different worlds. Focus on the ones that have “small” and/or “coarse” in their name as they don’t require so much resources and should run more smoothly. You can also add the argument `gui:=false` when you launch it to remove the simulation visualisation. Discuss the different growth stages and consider which one you will initially use for your assessment.
 
 # Task 2: OpenCV and ROS
 
