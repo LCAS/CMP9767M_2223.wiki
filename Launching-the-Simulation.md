@@ -8,7 +8,7 @@
 
       roslaunch bacchus_gazebo vineyard_demo.launch
 
-  The Gazebo simulator is on pause by default after launching so you need to press the 'play' button in the bottom toolbar of Gazebo to start the simulation.
+  The Gazebo simulator might be on pause after launching so you need to press the 'play' button in the bottom toolbar of Gazebo to start the simulation.
 
 
 * More complex environment with different plant stages:
