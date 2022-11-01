@@ -4,7 +4,7 @@ First, make sure that you have a working copy of the course's repository in your
 Run `uol_cmp9767m_tutorial image_projection_1.py` node which projects a 3D point from the (front) camera to image coordinates. Inspect the code and experiment with different values. What camera coordinates (x,y) correspond to the image borders of the Kinect sensor, assuming we are operating on the plane 1 m ahead of the camera (z=1.0)?
 
 # Task 2: World-to-image projection
-Run `uol_cmp9767m_tutorial image_projection_2.py` node. The node visualizes the coordinates of the ground point 5 m in front of the camera specified in the robot frame (`base_link`) transformed into the camera frame (`kinect2_front_rgb_optical_frame`). Now find the distance in front of the camera which will mark exactly the horizon line.
+Run `uol_cmp9767m_tutorial image_projection_2.py` node. The node visualizes the coordinates of a ground point 5 m in front of the camera specified in the robot frame (`base_link`) transformed into the camera frame (`kinect2_front_rgb_optical_frame`). Now find the distance in front of the camera which will mark exactly the horizon line.
 
 Now place a unit sphere in front of the robot in Gazebo at an arbitrary position and note its pose in world/map coordinates. Now change your node so that the transform is calculated between the map and the camera coordinates. Then, hand-code the 3D point of the sphere in map coordinates and inspect the results. Is the blue dot representing the sphere's centre point?
 
