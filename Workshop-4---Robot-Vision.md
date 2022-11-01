@@ -31,7 +31,7 @@ Now, let us move the robot around your simulated environment using the rviz inte
 ## Some OpenCV nodes readily available
 
 * Look at [http://wiki.ros.org/opencv_apps](http://wiki.ros.org/opencv_apps)
-* install with `sudo apt-get update && apt-get install ros-noetic-opencv-apps`
+* install with `sudo apt-get update && sudo apt-get install ros-noetic-opencv-apps`
 * e.g. run any of the following:
 	* `rosrun opencv_apps simple_flow image:=/camera/image_raw`
 	* `rosrun opencv_apps find_contours image:=/camera/image_raw`
