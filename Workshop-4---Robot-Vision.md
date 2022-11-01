@@ -17,7 +17,7 @@ Now, let us move the robot around your simulated environment using the rviz inte
 ## Streaming and viewing images
 
 * launch the simulator as before
-* view image streams: `rqt_image_view` (e.g. visualise the camera's image from topic `/thorvald_001/kinect2_left_camera/hd/image_color_rect`)
+* view image streams whilst driving the robot around: `rqt_image_view` (e.g. visualise the camera's image from topic `/thorvald_001/kinect2_left_camera/hd/image_color_rect`)
 * measure the frequency of an image topic: `rostopic hz <topic_name>`
 
 ## Coding practice in Python using `cv_bridge`
