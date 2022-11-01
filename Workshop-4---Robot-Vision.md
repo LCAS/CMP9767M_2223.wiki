@@ -47,7 +47,7 @@ These tasks benefit from a live camera stream which is impractical in our lab se
 * install with `sudo apt-get install ros-noetic-find-object-2d`
 * run as `rosrun find_object_2d find_object_2d image:=<image_topic>`
 * train different objects and try different features
-* _optional_: download the bag file from [https://lcas.lincoln.ac.uk/nextcloud/index.php/s/QQ3fTkYdoD4biaz](https://lcas.lincoln.ac.uk/nextcloud/index.php/s/QQ3fTkYdoD4biaz) and use it as an image source
+* Download the bag file from [https://lcas.lincoln.ac.uk/nextcloud/index.php/s/QQ3fTkYdoD4biaz](https://lcas.lincoln.ac.uk/nextcloud/index.php/s/QQ3fTkYdoD4biaz) and use it as an image source. Train a strawberry detector using one of the local features and see how many can be counted using a single template.
 
 ### YOLO
 First, read about [YOLO](https://pjreddie.com/darknet/yolo/), and even the original [paper](https://pjreddie.com/media/files/papers/yolo_1.pdf).
