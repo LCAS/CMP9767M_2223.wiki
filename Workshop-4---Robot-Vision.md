@@ -58,7 +58,7 @@ First, read about [YOLO](https://pjreddie.com/darknet/yolo/), and even the origi
 * edit `./darknet_ros/darknet_ros/config/ros.yaml` to use the correct image topic, e.g.: 
 	```
 	  camera_reading:
-	    topic: /camera/image_raw
+	    topic: /camera/camera2/color/image_raw
     	queue_size: 1
     ```
 * source your workspace and run as `roslaunch darknet_ros darknet_ros.launch`
