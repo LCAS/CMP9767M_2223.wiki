@@ -10,6 +10,8 @@ Make sure you have worked through the main workshops to date, in particular make
 
 Read [[Launching the Simulation]] and try out different worlds. Focus on the ones that have “small” and/or “coarse” in their name as they don’t require so much resources and should run more smoothly. You can also add the argument `gui:=false` when you launch it to remove the simulation visualisation. Discuss the different growth stages and consider which one you will initially use for your assessment.
 
+Now, let us move the robot around your simulated environment using the rviz interface. For that, you need to change the navigation goal topic by selecting from the rviz menu "Panels/Tool Properties" and prepending '/thorvald_001' to the 2D Nav Goal topic. You should be able now to send the robot from the rviz interface to any place by specifying 2D Nav Goal from the top menu. You can select the target position of the robot in the map and its orientation using an arrow.
+
 # Task 2: OpenCV and ROS
 
 ## Streaming and viewing images
