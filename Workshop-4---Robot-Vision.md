@@ -26,9 +26,7 @@ Now, let us move the robot around your simulated environment using the rviz inte
 * be inspired by the following example [`opencv_test.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/opencv_test.py) and code some small piece of python code that subscribes to the simulated Kinect camera of your Thorvald robot, and e.g. masks out any green stuff in the image. For masking out, the OpenCV function [`inRange`](https://docs.opencv.org/3.4/da/d97/tutorial_threshold_inRange.html) can be quite handy as also used in [this code](https://github.com/LCAS/teaching/blob/42132582719f52c6e941b2d7eb372715a530f856/cmp3103m-code-fragments/scripts/color_contours.py#L33-L35)
 * Publish and visualise the result from the above operation (e.g. publish your own ROS image from your OpenCV image, and display it in something like `rqt_image_view`)
 
-# Task 3: More fun with Computer Vision (_optional_) 
-
-## Some OpenCV nodes readily available
+## Readily available OpenCV nodes
 
 * Look at [http://wiki.ros.org/opencv_apps](http://wiki.ros.org/opencv_apps)
 * install with `sudo apt-get update && sudo apt-get install ros-noetic-opencv-apps`
@@ -37,13 +35,17 @@ Now, let us move the robot around your simulated environment using the rviz inte
 	* `rosrun opencv_apps find_contours image:=/thorvald_001/kinect2_front_camera/hd/image_color_rect`
 	* you can view the output using `rqt_image_view` and look for a specific topic name (e.g. for `simple_flow` that should be `simple_flow_xxx/image`)
 
+# Task 3: More fun with Computer Vision (_optional_) 
+
+These tasks benefit from a live camera stream which is impractical in our lab setup. Therefore attempt these tasks if you either have access to the camera or a suitable video stream.
+
 ## 2D Object Detection
 
 ### Local feature-based
 * read [http://introlab.github.io/find-object/](http://introlab.github.io/find-object/) and [http://wiki.ros.org/find_object_2d](http://wiki.ros.org/find_object_2d)
 * read about the feature detectors and descriptors used in the [OpenCV Documentation](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_feature2d/py_table_of_contents_feature2d/py_table_of_contents_feature2d.html)
 * install with `sudo apt-get install ros-noetic-find-object-2d`
-* run as `rosrun find_object_2d find_object_2d image:=/camera/image_raw`
+* run as `rosrun find_object_2d find_object_2d image:=<image_topic>`
 * train different objects and try different features
 * _optional_: download the bag file from [https://lcas.lincoln.ac.uk/nextcloud/index.php/s/QQ3fTkYdoD4biaz](https://lcas.lincoln.ac.uk/nextcloud/index.php/s/QQ3fTkYdoD4biaz) and use it as an image source
 
