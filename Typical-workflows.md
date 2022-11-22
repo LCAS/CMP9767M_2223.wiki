@@ -6,7 +6,7 @@
 1. go to the source directory: `cd ~/CMP9767M_ws/src`
 1. update system `sudo apt-get update && sudo apt-get upgrade`
 1. install all dependencies: `rosdep install --from-paths . -i -y`
-1. clone any repository you want to us: `git clone https://github.com/YOURNAME/CMP9767M.git`
+1. clone any repository you want to use: `git clone https://github.com/YOURNAME/CMP9767M.git`
 1. go to your local cloned repository (`cd ~/CMP9767M_ws/src/CMP9767M`)  and configure git: 
     1. `git config credential.helper cache` (avoids retyping password again and again)
     1. `git config user.name "YOUR NAME"`
