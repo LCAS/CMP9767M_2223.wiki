@@ -6,6 +6,7 @@
 * [[useful resources]] (partially outdated)
 * [[using the module resources in docker]]
 * [[Launching the Simulation]]
+* [[working with GitHub for workshop tasks and assignment]]
 
 
 ## Workshops
@@ -30,13 +31,11 @@ Make sure you catch up with previous weeks, particularly with [[Workshop 3 - TFs
 * [[Workshop 7 - Navigation]]
 ### Week 9
 * [[Workshop 8 - Topological Navigation]]
-* Assignment: progress milestone, show us what you've got!
-### Week 10 (enhancement week)
-### Week 11
+### Week 10
 * [[Workshop 9 - Mapping]]
-### Week 12
+### Week 11
 * [[Workshop 10 - Manipulation (MoveIt)]]
-### Week 13
+### Week 12
 * [[Software Engineering Principles in Robotics]] (but mostly: finalise your assessment)
 
 <!---
