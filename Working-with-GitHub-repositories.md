@@ -1,4 +1,4 @@
-# Working with GitHub repositories
+# Workflow
 
 It is assumed that you have a running [docker distribution](https://github.com/LCAS/CMP9767M/wiki/using-the-module-resources-in-docker) and an opened terminal window. In addition, it is assumed that you have access either to a [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) of the workshop repository (e.g. at github.com/YOURNAME/CMP9767M) if you work on the workshop tasks, or to your own repository containing the assignment code.
  
