@@ -2,7 +2,7 @@
 
 * You should start working on your assignment this week but the workshop tasks below should help you in developing additional functionality for your individual projects.
 
-* Pull the recent version of the docker image as described [here](https://github.com/LCAS/CMP9767M/wiki/using-the-module-resources-in-docker#using-the-modules-docker-image). 
+* Pull the recent version of the docker image as described in Step 3 of the [docker setup](https://github.com/LCAS/CMP9767M/wiki/using-the-module-resources-in-docker#using-the-modules-docker-image). 
 
 The tutorial code is included in the [`uol_cmp9767m_tutorial`](https://github.com/LCAS/CMP9767M/tree/master/uol_cmp9767m_tutorial) folder. If you are unsure about a typical workflow when working with the course material, have a look at this [tutorial](https://github.com/LCAS/CMP9767M/wiki/Working-with-GitHub-repositories).
 
