@@ -77,21 +77,3 @@ In this task, you will create an action client that can send goals to the robot'
 2. In another terminal run `rosrun uol_cmp9767m_tutorial set_topo_nav_goal.py` and see what is happening. 
 3. Look at the script [`uol_cmp9767m_tutorial/scritps/set_topo_nav_goal.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/set_topo_nav_goal.py) to see how the goals are sent. 
 4. Copy and modify the script to send the robot to the new node added in Task 2.
-
-# Task 4 - ROS Actions (optional)
-
-An action specification (`DoDishes.action`) is in the `action` folder of package `uol_cmp9767m_tutorial`. Also two scripts (first an action server and the second an action client), which use this action specification are provided. 
-
-1. You have to enable the action specification by modifying `CMakeLists.txt` and `package.xml` files. Search for lines with "`For DoDishesAction: uncomment the following lines`" and uncomment the lines just below it.
-    - Go to the root of your catkin workspace in a terminal and do a `catkin_make install`
-    - Look in the `install/share/uol_cmp9767m_tutorial/msg` folder, for the new `.msg` files generated based on the `DoDishes.action`.
-1. Enable the action service and action client scripts in `CMakeLists.txt` install target. While this is not necessary for running these scripts from the catkin workspace, it is necessary to bundle these scripts in the `scripts` directory when binaries are built. Search for lines with "`For scripts using DoDishesAction: uncomment the following lines`" and uncomment the lines immediately following it.
-    - Go to the root of your catkin workspace in a terminal and do a `catkin_make install`
-    - Look in the `install/lib/uol_cmp9767m_tutorial/` folder. The python scripts you enabled in the install targets must be in there.
-1. Test the scripts that use `DoDishes.action` specification. Run the following lines from the terminal. Repeat the third line multiple times and see what happens. 
-    - `roscore`
-    - `rosrun uol_cmp9767m_tutorial do_dishes_server.py`
-    - `rosrun uol_cmp9767m_tutorial do_dishes_client.py`
-    - Inspect `rosrun uol_cmp9767m_tutorial/scripts/do_dishes_server.py` and `rosrun uol_cmp9767m_tutorial/scripts/do_dishes_server.py` to see how an action service is created and executes when a goal is received, how a goal is sent from the client etc.
-    - Modify these scripts, so that the goal will be sent with a `diswasher_id` (already in the DoDishesGoal.msg) and the server will keep track of the total dishes done in each dishwasher_id and returns the `total_dishes_cleaned` for the `dishwasher_id` in the goal.
-
