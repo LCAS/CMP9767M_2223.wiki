@@ -2,6 +2,10 @@
 
 * You should start working on your assignment this week but the workshop tasks below should help you in developing additional functionality for your individual projects.
 
+* Install today's packages: 
+    ```
+    sudo apt-get install ros-noetic-rospy-message-converter
+    ```
 The tutorial code is included in the [`uol_cmp9767m_tutorial`](https://github.com/LCAS/CMP9767M/tree/master/uol_cmp9767m_tutorial) folder. 
 
 # Task 1 - Map Demo
