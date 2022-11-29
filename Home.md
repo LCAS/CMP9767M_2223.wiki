@@ -6,7 +6,7 @@
 * [[useful resources]] (partially outdated)
 * [[using the module resources in docker]]
 * [[Launching the Simulation]]
-* [[working with GitHub for workshop tasks and assignment]]
+* [[Working with GitHub repositories]]
 
 
 ## Workshops
