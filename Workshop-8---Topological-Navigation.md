@@ -4,7 +4,7 @@
 
 * Pull the recent version of the docker image as described in Step 3 of the [docker setup](https://github.com/LCAS/CMP9767M/wiki/using-the-module-resources-in-docker#using-the-modules-docker-image).
 
-* Install additional packages that did not make it to the final release of the docker image:
+* Install additional packages that did not make it into the final release of the docker image:
     ```
     sudo apt-get install \
         ros-noetic-mongodb-store \
