@@ -7,7 +7,7 @@
 * Install additional packages that did not make it to the final release of the docker image:
     ```
     sudo apt-get install \
-        ros-noetic-mongodb-store
+        ros-noetic-mongodb-store \
         ros-noetic-rospy-message-converter
     ``` 
 
