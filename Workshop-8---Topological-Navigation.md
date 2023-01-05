@@ -84,6 +84,3 @@ In this task, you will create an action client that can send goals to the robot'
 2. In another terminal run `rosrun uol_cmp9767m_tutorial set_topo_nav_goal.py` and see what is happening. 
 3. Look at the script [`uol_cmp9767m_tutorial/scritps/set_topo_nav_goal.py`](https://github.com/LCAS/CMP9767M/blob/master/uol_cmp9767m_tutorial/scripts/set_topo_nav_goal.py) to see how the goals are sent. 
 4. Copy and modify the script to send the robot to the new node added in Task 2.
-
-
-THIS IS NOT NEEDED!
